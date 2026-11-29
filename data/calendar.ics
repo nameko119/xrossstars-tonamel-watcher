@@ -2379,6 +2379,21 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:tonamel-KOpwA@xrossstars-watcher
+DTSTAMP:20261129T190907Z
+SEQUENCE:0
+DTSTART:20261205T020000Z
+DTEND:20261205T060000Z
+SUMMARY:狂人杯　#05
+DESCRIPTION:会場: オフライン / 越谷コミュニティセンター
+ 第1和室\n主催: 価格保証宣言！\n定員: 32人\nエントリー
+ 期間: 2026/11/29(日) 13:00 〜\n\nhttps://tonamel.com/competition/KOpwA
+URL:https://tonamel.com/competition/KOpwA
+LOCATION:越谷コミュニティセンター第1和室
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:tonamel-LKMvQ@xrossstars-watcher
 DTSTAMP:20261120T095637Z
 SEQUENCE:0
