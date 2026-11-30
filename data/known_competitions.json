@@ -2,29 +2,19 @@
   "meta": {
     "schema_version": 1,
     "note": "初回実行時にTonamel掲載中の大会がここへ書き込まれます。空のままにしておいてください。",
-    "last_run": "2026-11-30T04:09:07.455859+09:00",
+    "last_run": "2026-11-30T10:53:41.545956+09:00",
     "count": 174,
     "last_run_info": {
       "list_count": 23,
       "api_hit": 23,
-      "new": 1,
+      "new": 0,
       "changed": 0,
       "notify": {
-        "mode": "deferred",
-        "pending": {
-          "seed": null,
-          "new": 1,
-          "changed": 0
-        }
+        "mode": "sent",
+        "sent": 1,
+        "delivered_pending": true
       },
       "errors": []
-    },
-    "pending": {
-      "seed": null,
-      "new": [
-        "KOpwA"
-      ],
-      "changed": []
     }
   },
   "competitions": {
@@ -5510,7 +5500,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-20T04:27:50.368180+09:00",
-      "last_updated": "2026-11-30T04:09:07.441752+09:00",
+      "last_updated": "2026-11-30T10:53:40.396702+09:00",
       "seq": 0
     },
     "JPwj8": {
@@ -5546,7 +5536,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-11T18:14:30.582484+09:00",
-      "last_updated": "2026-11-30T04:09:07.441752+09:00",
+      "last_updated": "2026-11-30T10:53:40.396702+09:00",
       "seq": 0
     },
     "KOpwA": {
@@ -5575,18 +5565,14 @@
       "raw_json": {
         "id": "KOpwA",
         "title": "狂人杯　#05",
-        "region": "JP",
-        "useDetailEntryMenu": false,
+        "status": "OPENED",
         "useMultiPhaseTournament": false,
         "publicStatus": "PUBLIC",
-        "contact": "@kakakuhos",
-        "status": "OPENED",
-        "useExternalSiteForEntry": false,
-        "advertisementDisabled": false,
+        "region": "JP",
         "__typename": "Competition"
       },
       "first_seen": "2026-11-30T04:09:07.441752+09:00",
-      "last_updated": "2026-11-30T04:09:07.441752+09:00",
+      "last_updated": "2026-11-30T10:53:40.396702+09:00",
       "seq": 0
     },
     "LKMvQ": {
@@ -5622,7 +5608,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-20T18:56:37.190232+09:00",
-      "last_updated": "2026-11-30T04:09:07.441752+09:00",
+      "last_updated": "2026-11-30T10:53:40.396702+09:00",
       "seq": 0
     },
     "ZPYpT": {
@@ -5658,7 +5644,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-08T03:40:33.629149+09:00",
-      "last_updated": "2026-11-30T04:09:07.441752+09:00",
+      "last_updated": "2026-11-30T10:53:40.396702+09:00",
       "seq": 0
     },
     "2UwTA": {
@@ -5694,7 +5680,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-23T19:40:07.801332+09:00",
-      "last_updated": "2026-11-30T04:09:07.441752+09:00",
+      "last_updated": "2026-11-30T10:53:40.396702+09:00",
       "seq": 0
     },
     "Y4lin": {
@@ -5730,7 +5716,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-17T23:16:50.279777+09:00",
-      "last_updated": "2026-11-30T04:09:07.441752+09:00",
+      "last_updated": "2026-11-30T10:53:40.396702+09:00",
       "seq": 0
     },
     "R1nzg": {
@@ -5766,7 +5752,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-17T23:16:50.279777+09:00",
-      "last_updated": "2026-11-30T04:09:07.441752+09:00",
+      "last_updated": "2026-11-30T10:53:40.396702+09:00",
       "seq": 0
     },
     "oykgt": {
@@ -5802,7 +5788,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-22T18:40:44.135247+09:00",
-      "last_updated": "2026-11-30T04:09:07.441752+09:00",
+      "last_updated": "2026-11-30T10:53:40.396702+09:00",
       "seq": 0
     },
     "wtL9e": {
@@ -5838,7 +5824,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-23T19:40:07.801332+09:00",
-      "last_updated": "2026-11-30T04:09:07.441752+09:00",
+      "last_updated": "2026-11-30T10:53:40.396702+09:00",
       "seq": 0
     },
     "LJnrB": {
@@ -5874,7 +5860,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-19T19:10:27.210966+09:00",
-      "last_updated": "2026-11-30T04:09:07.441752+09:00",
+      "last_updated": "2026-11-30T10:53:40.396702+09:00",
       "seq": 0
     },
     "sDLCW": {
@@ -5910,7 +5896,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-23T03:25:54.881742+09:00",
-      "last_updated": "2026-11-30T04:09:07.441752+09:00",
+      "last_updated": "2026-11-30T10:53:40.396702+09:00",
       "seq": 0
     },
     "Avj2H": {
@@ -5982,7 +5968,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-02T22:22:47.801906+09:00",
-      "last_updated": "2026-11-30T04:09:07.441752+09:00",
+      "last_updated": "2026-11-30T10:53:40.396702+09:00",
       "seq": 0
     },
     "Nawxx": {
@@ -6018,7 +6004,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-24T15:54:50.624608+09:00",
-      "last_updated": "2026-11-30T04:09:07.441752+09:00",
+      "last_updated": "2026-11-30T10:53:40.396702+09:00",
       "seq": 0
     },
     "Pogvt": {
@@ -6054,7 +6040,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-20T04:27:50.368180+09:00",
-      "last_updated": "2026-11-30T04:09:07.441752+09:00",
+      "last_updated": "2026-11-30T10:53:40.396702+09:00",
       "seq": 0
     },
     "rkrv8": {
@@ -6090,7 +6076,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-23T03:25:54.881742+09:00",
-      "last_updated": "2026-11-30T04:09:07.441752+09:00",
+      "last_updated": "2026-11-30T10:53:40.396702+09:00",
       "seq": 0
     },
     "5wRQR": {
@@ -6126,7 +6112,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-23T03:25:54.881742+09:00",
-      "last_updated": "2026-11-30T04:09:07.441752+09:00",
+      "last_updated": "2026-11-30T10:53:40.396702+09:00",
       "seq": 0
     },
     "Q3g0B": {
@@ -6162,7 +6148,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-08-26T23:01:21.797504+09:00",
-      "last_updated": "2026-11-30T04:09:07.441752+09:00",
+      "last_updated": "2026-11-30T10:53:40.396702+09:00",
       "seq": 2
     },
     "UmmZh": {
@@ -6198,7 +6184,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-15T21:39:29.967632+09:00",
-      "last_updated": "2026-11-30T04:09:07.441752+09:00",
+      "last_updated": "2026-11-30T10:53:40.396702+09:00",
       "seq": 0
     },
     "1T2ww": {
@@ -6234,7 +6220,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-14T03:29:03.243195+09:00",
-      "last_updated": "2026-11-30T04:09:07.441752+09:00",
+      "last_updated": "2026-11-30T10:53:40.396702+09:00",
       "seq": 0
     },
     "Fg4DL": {
@@ -6270,7 +6256,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-23T19:40:07.801332+09:00",
-      "last_updated": "2026-11-30T04:09:07.441752+09:00",
+      "last_updated": "2026-11-30T10:53:40.396702+09:00",
       "seq": 0
     },
     "zGrd4": {
@@ -6306,7 +6292,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-15T21:39:29.967632+09:00",
-      "last_updated": "2026-11-30T04:09:07.441752+09:00",
+      "last_updated": "2026-11-30T10:53:40.396702+09:00",
       "seq": 0
     },
     "QIt25": {
@@ -6342,7 +6328,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-23T19:40:07.801332+09:00",
-      "last_updated": "2026-11-30T04:09:07.441752+09:00",
+      "last_updated": "2026-11-30T10:53:40.396702+09:00",
       "seq": 0
     }
   }
