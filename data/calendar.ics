@@ -2581,6 +2581,22 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:tonamel-RTrMJ@xrossstars-watcher
+DTSTAMP:20261130T112720Z
+SEQUENCE:0
+DTSTART:20261214T103000Z
+DTEND:20261214T143000Z
+SUMMARY:N杯♯4
+DESCRIPTION:会場: オフライン / SuperKaBoS+ゲオ二の宮本店\n主
+ 催: エミーティカ（のじ）\n参加費: 500円(現金のみでお
+ 願いします)\n定員: 16人\nエントリー期間: 2026/11/30(月) 20
+ :00 〜\n\nhttps://tonamel.com/competition/RTrMJ
+URL:https://tonamel.com/competition/RTrMJ
+LOCATION:SuperKaBoS+ゲオ二の宮本店
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:tonamel-Pogvt@xrossstars-watcher
 DTSTAMP:20261119T192750Z
 SEQUENCE:0
