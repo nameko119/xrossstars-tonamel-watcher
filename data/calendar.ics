@@ -2439,6 +2439,21 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:tonamel-pvAL3@xrossstars-watcher
+DTSTAMP:20261201T043644Z
+SEQUENCE:0
+DTSTART:20261206T050000Z
+DTEND:20261206T090000Z
+SUMMARY:XrossStars トイコンプCS 〜1on1〜inトイコンプ岸和田
+DESCRIPTION:会場: オフライン / トイコンプ岸和田店\n主催: 
+ トイコンプ岸和田店\n定員: 32人\nエントリー期間: 2026/11
+ /30(月) 22:00 〜\n\nhttps://tonamel.com/competition/pvAL3
+URL:https://tonamel.com/competition/pvAL3
+LOCATION:トイコンプ岸和田店
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:tonamel-Y4lin@xrossstars-watcher
 DTSTAMP:20261117T141650Z
 SEQUENCE:0
@@ -2640,6 +2655,21 @@ DESCRIPTION:会場: オフライン / トレーディングカードショ
  /5wRQR
 URL:https://tonamel.com/competition/5wRQR
 LOCATION:トレーディングカードショップ193 秋葉原店
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tonamel-BsNkJ@xrossstars-watcher
+DTSTAMP:20261201T043644Z
+SEQUENCE:0
+DTSTART:20261225T110000Z
+DTEND:20261225T150000Z
+SUMMARY:クロスタBambi杯3
+DESCRIPTION:会場: オフライン / カードショップBambi\n主催: 
+ カードショップBambi\n定員: 16人\nエントリー期間: 2026/12/
+ 01(火) 12:00 〜\n\nhttps://tonamel.com/competition/BsNkJ
+URL:https://tonamel.com/competition/BsNkJ
+LOCATION:カードショップBambi
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
