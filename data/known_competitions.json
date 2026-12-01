@@ -2,13 +2,13 @@
   "meta": {
     "schema_version": 1,
     "note": "初回実行時にTonamel掲載中の大会がここへ書き込まれます。空のままにしておいてください。",
-    "last_run": "2026-12-01T13:36:45.731149+09:00",
-    "count": 177,
+    "last_run": "2026-12-02T08:43:11.337555+09:00",
+    "count": 179,
     "last_run_info": {
-      "list_count": 26,
-      "api_hit": 26,
+      "list_count": 28,
+      "api_hit": 28,
       "new": 2,
-      "changed": 0,
+      "changed": 1,
       "notify": {
         "mode": "sent",
         "sent": 1,
@@ -5500,7 +5500,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-20T04:27:50.368180+09:00",
-      "last_updated": "2026-12-01T13:36:44.523551+09:00",
+      "last_updated": "2026-12-02T08:43:10.002992+09:00",
       "seq": 0
     },
     "JPwj8": {
@@ -5536,7 +5536,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-11T18:14:30.582484+09:00",
-      "last_updated": "2026-12-01T13:36:44.523551+09:00",
+      "last_updated": "2026-12-02T08:43:10.002992+09:00",
       "seq": 0
     },
     "KOpwA": {
@@ -5572,7 +5572,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-30T04:09:07.441752+09:00",
-      "last_updated": "2026-12-01T13:36:44.523551+09:00",
+      "last_updated": "2026-12-02T08:43:10.002992+09:00",
       "seq": 0
     },
     "LKMvQ": {
@@ -5608,7 +5608,46 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-20T18:56:37.190232+09:00",
-      "last_updated": "2026-12-01T13:36:44.523551+09:00",
+      "last_updated": "2026-12-02T08:43:10.002992+09:00",
+      "seq": 0
+    },
+    "jsIvs": {
+      "id": "jsIvs",
+      "url": "https://tonamel.com/competition/jsIvs",
+      "title": "【12/5開催】ふらっとクロスタ交流会【flat-工房池袋店】",
+      "start_at": "2026-12-05T14:00:00+09:00",
+      "end_at": null,
+      "start_date": "2026-12-05",
+      "format": "オフライン",
+      "venue": "flat-工房池袋店",
+      "address": "14:10～マッチング発表、1回戦開始",
+      "organizer": "flat-工房池袋店",
+      "entry_fee": "",
+      "capacity": "32人",
+      "entry_period": "2026/12/01(火) 19:00 〜",
+      "image_url": "https://img.tonamel.com/c!/f=webp:auto,w=512,h=288,a=2/upload_images/organize_competition/5zOhY/71573ab2f6f1ac8b9ca39b9daccbc6252021049eaea161efdf475280dbc0e6c7.png",
+      "prefecture": "東京都",
+      "region": "関東",
+      "capacity_num": 32,
+      "fee_num": null,
+      "is_online": false,
+      "source": "detail",
+      "detail_version": 3,
+      "raw_text": "【12/5開催】ふらっとクロスタ交流会【flat-工房池袋店】\n主催：\nflat-工房池袋店\nXrossStars\nイベント開始予定\n2026/12/05(土) 14:00 〜\nトーナメント形式\nスイスドロー\n参加枠の上限\n32人\n参加枠の上限を超えた場合\nエントリー先着順\nエントリーした日時が早い順に参加が自動的に確定します。\n開催形式\nオフライン\nイベント詳細\n【受付方法】\n\n・Tonamelにて事前エントリー。\n\n・定員を超えた場合 先着から繰り上げにて参加者を決定いたします。\n\n\n\n\n【対戦形式】\n\n・制限時間35分(時間切れの場合引き分け)\n\n・スイスドロー形式5回戦固定\n\n・フルマッチ(BO3)\n\n【スケジュール】\n\n13:30～14:00会場受付、参加費お支払い\n14:10～マッチング発表、1回戦開始\n\n\n\n\n【賞品】\n\n【参加賞】\n\nプロモパック Vol.7 1パック\n\n第5弾『Ignition Vortex』1パック\n\n\n\n\n【ランダム賞】\n\n第5弾『Ignition Vortex』1BOX ×3名様\n\nオフィシャルスリーブ1個 ×4名様\nオフィシャルダイス1個 ×1名様\n\n+参加者4名ごとに第5弾『Ignition Vortex』3パックを追加！\n\n\n\n\n【大会ルール】\n\n時間切れの場合はその時点で引き分け。\n\n延長ターン等はございませんのでご注意ください。\n\n\n\n\n本イベントは感染症対策を行って実施致します。\n\n・ご参加予定でイベント当日体調不良の方はご参加いただけません。\n\n・手指消毒にご協力ください。\n\n・会場内外でのトラブル、事故、盗難等について運営側は一切の責任を負いかねます。ご了承ください。\n\n・会場内でのトレード、カード販売や賭け事などの行為は一切禁止です。発見次第、退場処分を取らせていただきます。\n\n\n\n\n【持ち物】\n\n・大会で使用するデッキ\n・ダメージカウンター、またはその代用となるダイス等\n\n・替えのスリーブ\n\n・大会参加費 500円 ※現金のみ\n\n続きを読む\n開催場所\nflat-工房池袋店\n東京都豊島区東池袋１丁目２３−８ 東池袋ＩＳＫビル 5F\nシェア\nイベントID\njsIvs\n\nイベントに参加\n\nエントリー\n募集人数\n19/32人\nエントリー期間\n2026/12/01(火) 19:00 〜\n2026/12/05(土) 14:00\n\nエントリー\n\nあと3日\n\nトーナメント表確定\n主催者のトーナメント表確定をお待ちください。\n\nトーナメント表\n\n確定までお待ちください\n\nイベント\n\n参加者\n\nトーナメント表\n\nアナウンス\n\n新規登録\nログイン\nイベントをさがす\nXrossStars\n日本\n【12/5開催】ふらっとクロスタ交流会【flat-工房池袋店】\n人気のゲーム\nポケモンカードゲーム\nONE PIECEカードゲーム\nデュエル・マスターズ\nPokémon Trading Card Game Pocket\n遊戯王マスターデュエル\nストリートファイター6\n遊戯王OCG\n蟲神器\nGUILTY GEAR -STRIVE-\n大乱闘スマッシュブラザーズSPECIAL\n#コンパス 【戦闘摂理解析システム】\nウルトラマン カードゲーム\nデジモンカードゲーム\nユニオンアリーナ\nポケットモンスター スカーレット・バイオレット\nDUEL MASTERS PLAY’S\n© KAYAC Inc. All Rights Reserved.\n機能と特徴\nイベントをさがす\n使い方\n導入事例\n利用規約\nプライバシーポリシー\n特定商取引法に",
+      "raw_json": {
+        "id": "jsIvs",
+        "title": "【12/5開催】ふらっとクロスタ交流会【flat-工房池袋店】",
+        "region": "JP",
+        "useDetailEntryMenu": false,
+        "useMultiPhaseTournament": false,
+        "publicStatus": "PUBLIC",
+        "status": "OPENED",
+        "useExternalSiteForEntry": false,
+        "advertisementDisabled": false,
+        "__typename": "Competition"
+      },
+      "first_seen": "2026-12-02T08:43:10.002992+09:00",
+      "last_updated": "2026-12-02T08:43:10.002992+09:00",
       "seq": 0
     },
     "ZPYpT": {
@@ -5644,7 +5683,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-08T03:40:33.629149+09:00",
-      "last_updated": "2026-12-01T13:36:44.523551+09:00",
+      "last_updated": "2026-12-02T08:43:10.002992+09:00",
       "seq": 0
     },
     "2UwTA": {
@@ -5680,7 +5719,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-23T19:40:07.801332+09:00",
-      "last_updated": "2026-12-01T13:36:44.523551+09:00",
+      "last_updated": "2026-12-02T08:43:10.002992+09:00",
       "seq": 0
     },
     "pvAL3": {
@@ -5709,17 +5748,14 @@
       "raw_json": {
         "id": "pvAL3",
         "title": "XrossStars トイコンプCS 〜1on1〜inトイコンプ岸和田",
-        "region": "JP",
-        "useDetailEntryMenu": false,
+        "status": "OPENED",
         "useMultiPhaseTournament": false,
         "publicStatus": "PUBLIC",
-        "status": "OPENED",
-        "useExternalSiteForEntry": false,
-        "advertisementDisabled": false,
+        "region": "JP",
         "__typename": "Competition"
       },
       "first_seen": "2026-12-01T13:36:44.523551+09:00",
-      "last_updated": "2026-12-01T13:36:44.523551+09:00",
+      "last_updated": "2026-12-02T08:43:10.002992+09:00",
       "seq": 0
     },
     "Y4lin": {
@@ -5755,7 +5791,47 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-17T23:16:50.279777+09:00",
-      "last_updated": "2026-12-01T13:36:44.523551+09:00",
+      "last_updated": "2026-12-02T08:43:10.002992+09:00",
+      "seq": 0
+    },
+    "CRN81": {
+      "id": "CRN81",
+      "url": "https://tonamel.com/competition/CRN81",
+      "title": "Xross Stars練習会 #7",
+      "start_at": "2026-12-12T13:00:00+09:00",
+      "end_at": null,
+      "start_date": "2026-12-12",
+      "format": "オフライン",
+      "venue": "越谷コミュニティセンター　第2和室",
+      "address": "〒343-0845 埼玉県越谷市南越谷１丁目２８７６−１",
+      "organizer": "クロスタ川口界隈",
+      "entry_fee": "200円",
+      "capacity": "36人",
+      "entry_period": "2026/12/01(火) 13:00 〜",
+      "image_url": "https://img.tonamel.com/c!/f=webp:auto,w=512,h=288,a=2/upload_images/organize_competition/IPTqH/9b9173c564618c439adafca0fbd527c320d3088adaddc8683f8b670d44272a7d.png",
+      "prefecture": "埼玉県",
+      "region": "関東",
+      "capacity_num": 36,
+      "fee_num": 200,
+      "is_online": false,
+      "source": "detail",
+      "detail_version": 3,
+      "raw_text": "Xross Stars練習会 #7\n主催：\nクロスタ川口界隈\nXrossStars\nイベント開始予定\n2026/12/12(土) 13:00 〜\n出場枠の上限\n36人\n出場枠の上限を超えた場合\nエントリー先着順\n支払い済みになった順に参加が自動的に確定します。\n開催形式\nオフライン\nイベント詳細\n\nXross Stars練習会 #7\n\n\n\n\n📅 開催日時\n\n・12月12日（土）13:00〜21:30\n\n📍 場所\n\n越谷コミュニティセンター 第2和室\n\n\n\n\n〜東武スカイツリーライン「新越谷駅」〜\n\n〜JR武蔵野線「南越谷駅」 〜\n\n\n\n\n🫂 定員：36名（先着順）\n\n💰 参加費：200円\n\n🔥 内容\n\n・フリープレイ＆対戦練習\n\n・初心者歓迎！ルール説明もOK\n\n・みんなで熱いバトルしよう！\n\n持ち物：デッキ、プレイマット、筆記用具\n\n続きを読む\n開催場所\n越谷コミュニティセンター　第2和室\n〒343-0845 埼玉県越谷市南越谷１丁目２８７６−１\nシェア\nイベントID\nCRN81\n\nイベントに参加\n\nエントリー\n募集人数\n4/36人\n支払い済み人数\n0/36人\nエントリー料\n¥ 100\n募集人数の上限を超えた場合\nエントリー先着順\nエントリー期間\n2026/12/01(火) 13:00 〜\n2026/12/12(土) 21:00\n\nエントリー\n\nあと10日\n\nイベント\n\n参加者\n\nアナウンス\n\n新規登録\nログイン\nイベントをさがす\nXrossStars\n日本\nXross Stars練習会 #7\n人気のゲーム\nポケモンカードゲーム\nONE PIECEカードゲーム\nデュエル・マスターズ\nPokémon Trading Card Game Pocket\n遊戯王マスターデュエル\nストリートファイター6\n遊戯王OCG\n蟲神器\nGUILTY GEAR -STRIVE-\n大乱闘スマッシュブラザーズSPECIAL\n#コンパス 【戦闘摂理解析システム】\nウルトラマン カードゲーム\nデジモンカードゲーム\nユニオンアリーナ\nポケットモンスター スカーレット・バイオレット\nDUEL MASTERS PLAY’S\n© KAYAC Inc. All Rights Reserved.\n機能と特徴\nイベントをさがす\n使い方\n導入事例\n利用規約\nプライバシーポリシー\n特定商取引法に基づく表示\n謝辞\nお問い合わせ\n公式ツイッター",
+      "raw_json": {
+        "id": "CRN81",
+        "title": "Xross Stars練習会 #7",
+        "description": "<p>Xross Stars練習会 #7</p><p></p><p>📅 開催日時</p><p>・12月12日（土）13:00〜21:30</p><p>📍 場所</p><p>越谷コミュニティセンター 第2和室</p><p></p><p>〜東武スカイツリーライン「新越谷駅」〜</p><p>〜JR武蔵野線「南越谷駅」 〜</p><p></p><p>🫂 定員：36名（先着順）</p><p>💰 参加費：200円</p><p>🔥 内容</p><p>・フリープレイ＆対戦練習</p><p>・初心者歓迎！ルール説明もOK</p><p>・みんなで熱いバトルしよう！</p><p>持ち物：デッキ、プレイマット、筆記用具</p>",
+        "region": "JP",
+        "useDetailEntryMenu": false,
+        "useMultiPhaseTournament": false,
+        "publicStatus": "PUBLIC",
+        "status": "OPENED",
+        "useExternalSiteForEntry": false,
+        "advertisementDisabled": false,
+        "__typename": "Competition"
+      },
+      "first_seen": "2026-12-02T08:43:10.002992+09:00",
+      "last_updated": "2026-12-02T08:43:10.002992+09:00",
       "seq": 0
     },
     "R1nzg": {
@@ -5791,7 +5867,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-17T23:16:50.279777+09:00",
-      "last_updated": "2026-12-01T13:36:44.523551+09:00",
+      "last_updated": "2026-12-02T08:43:10.002992+09:00",
       "seq": 0
     },
     "oykgt": {
@@ -5827,7 +5903,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-22T18:40:44.135247+09:00",
-      "last_updated": "2026-12-01T13:36:44.523551+09:00",
+      "last_updated": "2026-12-02T08:43:10.002992+09:00",
       "seq": 0
     },
     "wtL9e": {
@@ -5863,7 +5939,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-23T19:40:07.801332+09:00",
-      "last_updated": "2026-12-01T13:36:44.523551+09:00",
+      "last_updated": "2026-12-02T08:43:10.002992+09:00",
       "seq": 0
     },
     "LJnrB": {
@@ -5899,7 +5975,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-19T19:10:27.210966+09:00",
-      "last_updated": "2026-12-01T13:36:44.523551+09:00",
+      "last_updated": "2026-12-02T08:43:10.002992+09:00",
       "seq": 0
     },
     "sDLCW": {
@@ -5935,7 +6011,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-23T03:25:54.881742+09:00",
-      "last_updated": "2026-12-01T13:36:44.523551+09:00",
+      "last_updated": "2026-12-02T08:43:10.002992+09:00",
       "seq": 0
     },
     "Avj2H": {
@@ -6007,7 +6083,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-02T22:22:47.801906+09:00",
-      "last_updated": "2026-12-01T13:36:44.523551+09:00",
+      "last_updated": "2026-12-02T08:43:10.002992+09:00",
       "seq": 0
     },
     "Nawxx": {
@@ -6043,13 +6119,13 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-24T15:54:50.624608+09:00",
-      "last_updated": "2026-12-01T13:36:44.523551+09:00",
+      "last_updated": "2026-12-02T08:43:10.002992+09:00",
       "seq": 0
     },
     "RTrMJ": {
       "id": "RTrMJ",
       "url": "https://tonamel.com/competition/RTrMJ",
-      "title": "N杯♯4",
+      "title": "N杯♯5",
       "start_at": "2026-12-14T19:30:00+09:00",
       "end_at": null,
       "start_date": "2026-12-14",
@@ -6068,19 +6144,23 @@
       "is_online": false,
       "source": "detail",
       "detail_version": 3,
-      "raw_text": "N杯♯4\n主催：\nエミーティカ（のじ）\nXrossStars\nイベント開始予定\n2026/12/14(月) 19:30 〜\nトーナメント形式\nスイスドロー\n参加枠の上限\n16人\n参加枠の上限を超えた場合\nチェックイン後のエントリー先着順\nチェックインした中でエントリーした日時が早い順に参加が自動的に確定します。\n開催形式\nオフライン\nイベント詳細\n\n\n\n\n【イベント概要】\n\n開催日時:12月13日(月)\n\n19:00〜受付開始\n\n19:30〜大会開始\n\n開催場所:SuperKaBoS+ゲオ二の宮本店\n\n定員:16名\n\n参加費:500円(現金のみでお願いします)\n\n\n\n\n【持ち物】\n\nデッキ\n\nダメカン、サイコロ等\n\nトナメルの操作をするためのスマホ\n\n\n\n\n【景品】\n\n1位:第5弾「Ignition Vortex」1箱\n\n1~2位\n\nオーガナイザーイベント限定黒ダイス1個\n\n※12月以降のオーガナイザーイベントにおいて、参加人数1〜8人の場合は上位1人、参加人数9人以上16人以下の場合には配布できる黒ダイスは2個になります。ご了承ください。\n\n参加賞:プロモーションカードパック\n\nこれ以外にもランダム賞ご用意しています。\n\n\n\n\n【大会形式】\n\nフルマッチ(BO3)\n\n個人戦スイスドロー4回戦(参加人数によって前後します)\n\n全勝者が1人になった時点で大会終了、順位確定とさせていただきます。\n\n2位以下の勝利数が同じ場合は、オポネント・マッチ・ウィン率（OMW%／オポ差）によって順位を決定します。\n\n制限時間は35分とします。制限時間内に決着が付かなかった場合には両者敗北とさせていただきます。時間内の投了はいつでも認められます。\n\n\n\n\n【ルールについて】\n\nXross Stars公式ルールに準拠します。\n\n運営人数の都合上、基本的にセルフジャッジとさせていただきます。効果処理や巻き戻しなどでお互いに納得がいかない場合には運営が対応いたします。\n\n使用可能カードについて\n\n①第1弾「Luminous Daybreak」〜「Ignition Vortex」までに収録されたカード、および2026年12月14日までに配布されたプロモーションカード。\n\n②BANカード(使用禁止)については12月14日までの公式ルール準拠とさせていただきます。\n\nBAN:エナジーチャージャー\n\n③いわゆるプロキシの使用は禁止とさせていただきます。\n\n\n\n\n【撮影について】\n\n運営が今後の活動報告や大会の記録・宣伝のために、試合中の写真撮影を行わせていただきます。あらかじめご了承ください。\n\n\n\n\n【その他】\n\n遅刻について\n時間通りの進行を行いたいので、遅刻の無いようによろしくお願いいたします。万が一遅刻をされる場合、こちらからエントリーしておきますので、早めの連絡をお願いいたします。\n\n（第一試合に間に合わない場合、第一試合は不戦敗となります）\n\nキャンセルについて\n\n体調不良等やむを得ない理由により大会に参加できないと判明した場合、大会受付前(当日19時半)までに主催X（旧Twitter）までご連絡ください。\n\nまた、無断キャンセルされた方は、次回以降の参加をお断りする場合があります。\n\n主催アカウント:エミーティカ(のじ)\n\n@godzilla5539\n\n\n\n\n\n\n\n続きを読む\n開催場所\nSuperKaBoS+ゲオ二の宮本店\n福井県福井市二の宮5-18-8\n連絡先\n@godzilla5539\nシェア\nイベントID\nRTrMJ\n\nイベントに参加\n\nエントリー\n募集人数",
+      "raw_text": "N杯♯5\n主催：\nエミーティカ（のじ）\nXrossStars\nイベント開始予定\n2026/12/14(月) 19:30 〜\nトーナメント形式\nスイスドロー\n参加枠の上限\n16人\n参加枠の上限を超えた場合\nチェックイン後のエントリー先着順\nチェックインした中でエントリーした日時が早い順に参加が自動的に確定します。\n開催形式\nオフライン\nイベント詳細\n\n\n\n\n【イベント概要】\n\n開催日時:12月14日(月)\n\n19:00〜受付開始\n\n19:30〜大会開始\n\n開催場所:SuperKaBoS+ゲオ二の宮本店\n\n定員:16名\n\n参加費:500円(現金のみでお願いします)\n\n\n\n\n【持ち物】\n\nデッキ\n\nダメカン、サイコロ等\n\nトナメルの操作をするためのスマホ\n\n\n\n\n【景品】\n\n1位:第5弾「Ignition Vortex」1箱\n\n1~2位\n\nオーガナイザーイベント限定黒ダイス1個\n\n※12月以降のオーガナイザーイベントにおいて、参加人数1〜8人の場合は上位1人、参加人数9人以上16人以下の場合には配布できる黒ダイスは2個になります。ご了承ください。\n\n参加賞:プロモーションカードパック\n\nこれ以外にもランダム賞ご用意しています。\n\n\n\n\n【大会形式】\n\nフルマッチ(BO3)\n\n個人戦スイスドロー4回戦(参加人数によって前後します)\n\n全勝者が1人になった時点で大会終了、順位確定とさせていただきます。\n\n2位以下の勝利数が同じ場合は、オポネント・マッチ・ウィン率（OMW%／オポ差）によって順位を決定します。\n\n制限時間は35分とします。制限時間内に決着が付かなかった場合には両者敗北とさせていただきます。時間内の投了はいつでも認められます。\n\n\n\n\n【ルールについて】\n\nXross Stars公式ルールに準拠します。\n\n運営人数の都合上、基本的にセルフジャッジとさせていただきます。効果処理や巻き戻しなどでお互いに納得がいかない場合には運営が対応いたします。\n\n使用可能カードについて\n\n①第1弾「Luminous Daybreak」〜「Ignition Vortex」までに収録されたカード、および2026年12月14日までに配布されたプロモーションカード。\n\n②BANカード(使用禁止)については12月14日までの公式ルール準拠とさせていただきます。\n\nBAN:エナジーチャージャー\n\n③いわゆるプロキシの使用は禁止とさせていただきます。\n\n\n\n\n【撮影について】\n\n運営が今後の活動報告や大会の記録・宣伝のために、試合中の写真撮影を行わせていただきます。あらかじめご了承ください。\n\n\n\n\n【その他】\n\n遅刻について\n時間通りの進行を行いたいので、遅刻の無いようによろしくお願いいたします。万が一遅刻をされる場合、こちらからエントリーしておきますので、早めの連絡をお願いいたします。\n\n（第一試合に間に合わない場合、第一試合は不戦敗となります）\n\nキャンセルについて\n\n体調不良等やむを得ない理由により大会に参加できないと判明した場合、大会受付前(当日19時半)までに主催X（旧Twitter）までご連絡ください。\n\nまた、無断キャンセルされた方は、次回以降の参加をお断りする場合があります。\n\n主催アカウント:エミーティカ(のじ)\n\n@godzilla5539\n\n\n\n\n\n\n\n続きを読む\n開催場所\nSuperKaBoS+ゲオ二の宮本店\n福井県福井市二の宮5-18-8\n連絡先\n@godzilla5539\nシェア\nイベントID\nRTrMJ\n\nイベントに参加\n\nエントリー\n募集人数",
       "raw_json": {
         "id": "RTrMJ",
-        "title": "N杯♯4",
-        "status": "OPENED",
+        "title": "N杯♯5",
+        "region": "JP",
+        "useDetailEntryMenu": false,
         "useMultiPhaseTournament": false,
         "publicStatus": "PUBLIC",
-        "region": "JP",
+        "contact": "@godzilla5539",
+        "status": "OPENED",
+        "useExternalSiteForEntry": false,
+        "advertisementDisabled": false,
         "__typename": "Competition"
       },
       "first_seen": "2026-11-30T20:27:20.675864+09:00",
-      "last_updated": "2026-12-01T13:36:44.523551+09:00",
-      "seq": 0
+      "last_updated": "2026-12-02T08:43:10.002992+09:00",
+      "seq": 1
     },
     "Pogvt": {
       "id": "Pogvt",
@@ -6115,7 +6195,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-20T04:27:50.368180+09:00",
-      "last_updated": "2026-12-01T13:36:44.523551+09:00",
+      "last_updated": "2026-12-02T08:43:10.002992+09:00",
       "seq": 0
     },
     "rkrv8": {
@@ -6151,7 +6231,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-23T03:25:54.881742+09:00",
-      "last_updated": "2026-12-01T13:36:44.523551+09:00",
+      "last_updated": "2026-12-02T08:43:10.002992+09:00",
       "seq": 0
     },
     "5wRQR": {
@@ -6187,7 +6267,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-23T03:25:54.881742+09:00",
-      "last_updated": "2026-12-01T13:36:44.523551+09:00",
+      "last_updated": "2026-12-02T08:43:10.002992+09:00",
       "seq": 0
     },
     "BsNkJ": {
@@ -6216,17 +6296,14 @@
       "raw_json": {
         "id": "BsNkJ",
         "title": "クロスタBambi杯3",
-        "region": "JP",
-        "useDetailEntryMenu": false,
+        "status": "OPENED",
         "useMultiPhaseTournament": false,
         "publicStatus": "PUBLIC",
-        "status": "OPENED",
-        "useExternalSiteForEntry": false,
-        "advertisementDisabled": false,
+        "region": "JP",
         "__typename": "Competition"
       },
       "first_seen": "2026-12-01T13:36:44.523551+09:00",
-      "last_updated": "2026-12-01T13:36:44.523551+09:00",
+      "last_updated": "2026-12-02T08:43:10.002992+09:00",
       "seq": 0
     },
     "Q3g0B": {
@@ -6262,7 +6339,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-08-26T23:01:21.797504+09:00",
-      "last_updated": "2026-12-01T13:36:44.523551+09:00",
+      "last_updated": "2026-12-02T08:43:10.002992+09:00",
       "seq": 2
     },
     "UmmZh": {
@@ -6298,7 +6375,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-15T21:39:29.967632+09:00",
-      "last_updated": "2026-12-01T13:36:44.523551+09:00",
+      "last_updated": "2026-12-02T08:43:10.002992+09:00",
       "seq": 0
     },
     "1T2ww": {
@@ -6334,7 +6411,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-14T03:29:03.243195+09:00",
-      "last_updated": "2026-12-01T13:36:44.523551+09:00",
+      "last_updated": "2026-12-02T08:43:10.002992+09:00",
       "seq": 0
     },
     "Fg4DL": {
@@ -6370,7 +6447,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-23T19:40:07.801332+09:00",
-      "last_updated": "2026-12-01T13:36:44.523551+09:00",
+      "last_updated": "2026-12-02T08:43:10.002992+09:00",
       "seq": 0
     },
     "zGrd4": {
@@ -6406,7 +6483,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-15T21:39:29.967632+09:00",
-      "last_updated": "2026-12-01T13:36:44.523551+09:00",
+      "last_updated": "2026-12-02T08:43:10.002992+09:00",
       "seq": 0
     },
     "QIt25": {
@@ -6442,7 +6519,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-23T19:40:07.801332+09:00",
-      "last_updated": "2026-12-01T13:36:44.523551+09:00",
+      "last_updated": "2026-12-02T08:43:10.002992+09:00",
       "seq": 0
     }
   }
