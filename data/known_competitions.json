@@ -2,18 +2,18 @@
   "meta": {
     "schema_version": 1,
     "note": "初回実行時にTonamel掲載中の大会がここへ書き込まれます。空のままにしておいてください。",
-    "last_run": "2026-12-04T23:00:51.706795+09:00",
-    "count": 184,
+    "last_run": "2026-12-05T06:57:24.351518+09:00",
+    "count": 185,
     "last_run_info": {
       "list_count": 32,
       "api_hit": 32,
-      "new": 2,
+      "new": 1,
       "changed": 0,
       "notify": {
         "mode": "deferred",
         "pending": {
           "seed": null,
-          "new": 2,
+          "new": 3,
           "changed": 0
         }
       },
@@ -23,7 +23,8 @@
       "seed": null,
       "new": [
         "7Zy0U",
-        "KrpEt"
+        "KrpEt",
+        "xueNT"
       ],
       "changed": []
     }
@@ -5583,7 +5584,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-11T18:14:30.582484+09:00",
-      "last_updated": "2026-12-04T23:00:51.684995+09:00",
+      "last_updated": "2026-12-05T06:57:24.313941+09:00",
       "seq": 0
     },
     "KOpwA": {
@@ -5619,7 +5620,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-30T04:09:07.441752+09:00",
-      "last_updated": "2026-12-04T23:00:51.684995+09:00",
+      "last_updated": "2026-12-05T06:57:24.313941+09:00",
       "seq": 0
     },
     "LKMvQ": {
@@ -5655,7 +5656,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-20T18:56:37.190232+09:00",
-      "last_updated": "2026-12-04T23:00:51.684995+09:00",
+      "last_updated": "2026-12-05T06:57:24.313941+09:00",
       "seq": 0
     },
     "jsIvs": {
@@ -5691,7 +5692,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-02T08:43:10.002992+09:00",
-      "last_updated": "2026-12-04T23:00:51.684995+09:00",
+      "last_updated": "2026-12-05T06:57:24.313941+09:00",
       "seq": 0
     },
     "ZPYpT": {
@@ -5727,7 +5728,46 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-08T03:40:33.629149+09:00",
-      "last_updated": "2026-12-04T23:00:51.684995+09:00",
+      "last_updated": "2026-12-05T06:57:24.313941+09:00",
+      "seq": 0
+    },
+    "xueNT": {
+      "id": "xueNT",
+      "url": "https://tonamel.com/competition/xueNT",
+      "title": "第11回 クロスタくろがねCS",
+      "start_at": "2026-12-06T13:00:00+09:00",
+      "end_at": null,
+      "start_date": "2026-12-06",
+      "format": "オフライン",
+      "venue": "G-PROJECT黒崎本店",
+      "address": "福岡県北九州市八幡西区藤田4丁目2－18　横尾ビル3F",
+      "organizer": "G-PROJECT",
+      "entry_fee": "500円",
+      "capacity": "16人",
+      "entry_period": "2026/12/05(土) 02:00 〜",
+      "image_url": "https://img.tonamel.com/c!/f=webp:auto,w=512,h=288,a=2/upload_images/organize_competition/c9PCM/bac36cf6cfcce5552cfa57ba628286d56fc407e89196bc049cbbcebcbff291ef.jpg",
+      "prefecture": "福岡県",
+      "region": "九州・沖縄",
+      "capacity_num": 16,
+      "fee_num": 500,
+      "is_online": false,
+      "source": "detail",
+      "detail_version": 3,
+      "raw_text": "第11回 クロスタくろがねCS\n主催：\nG-PROJECT\nXrossStars\nイベント開始予定\n2026/12/06(日) 13:00 〜\nトーナメント形式\nスイスドロー\n参加枠の上限\n16人\n参加枠の上限を超えた場合\nエントリー先着順\n支払い済みになった順に参加が自動的に確定します。\n開催形式\nオフライン\nイベント詳細\n\n【大会概要】\n\n開催日時：令和8年12月6日(日)　13:00開始\n\n受付時間：12:30～13:00\n\n参加定員：32名\n\n参加費：500円\n\n開催地：G-PROJECT黒崎本店\n\n【大会賞品】\n\n1位：『IGNITION VORTEX』1BOX\n\n参加賞：プロモカードパックVol.6+Vol.7\n\n【大会ルール】\n\n・XrossStars公式サイトの「ルール」に準拠します。\n\nhttps://xross-stars.com/rules\n\n【大会形式】\n\n・フルマッチのスイスドロー最大5回戦で実施いたします。\n\n・制限時間は1試合35分とします。35分経過時点で勝敗が決定していない場合は両者敗北となりますのでご注意ください。\n\n【注意事項】\n\n①効果処理等に関してはセルフジャッジで問題はありませんが、根拠の提示が不十分であったり、納得ができない場合はスタッフをお呼びください。\n\nまた、お互いの説明に関して不安が残る場合も、同様にスタッフをお呼びください。\n\n②カードを引きすぎてしまった、カードを落としてしまったなどはスタッフをお呼びください。\n\n③複数回に渡り同様の質問や動作でスタッフを呼ぶと、遅延や運営妨害が目的であると判断される可能性があります。\n\nその場合、注意や警告を与える場合があります。\n\n《その他会場の諸注意》\n\n貴重品等は、ご自分での管理を徹底していただきますようよろしくお願いします。\n\n会場にて出たゴミは、分別して捨ててください。ご協力お願いいたします。\n\n店内での飲食は原則禁止となっておりますが、ペットボトル、水筒等の蓋のできる飲料であればかまいませんので、ご注意ください。\n\n対戦が終わったあとは、デュエルスペース内にいる場合は、ご自身の席、もしくは空いてる席に座ってお待ちください。立って他の席の対戦の観戦はしないようにお願い致します。\n\n対戦スペースでのトレードは禁止です。\n\n対戦スペースでペンやカードなど、物品の貸し借りを行わないで下さい。\n\n席を立って他プレイヤーの対戦の観戦をしないで下さい。\n\n※上位入賞レシピは各種SNS等で公表する場合もありますので、ご了承ください。\n\n※参加費は運営費として使用します。\n\nまた、告知内容は予告なく変更される場合があります。ご了承ください。\n\n続きを読む\n開催場所\nG-PROJECT黒崎本店\n福岡県北九州市八幡西区藤田4丁目2－18　横尾ビル3F\nシェア\nイベントID\nxueNT\n\nイベントに参加\n\nエントリー\n募集人数\n0/16人\n支払い済み人数\n0/16人\nエントリー料\n¥ 500\n募集人数の上限を超えた場合\nエントリー先着順\nエントリー期間\n2026/12/05(土) 02:00 〜\n2026/12/06(日) 13:05\n\nエントリー\n\nあと1日\n\nトーナメント表確定\n主催者のトーナメント表確定をお待ちください。\n\nトーナメント表\n\n確定までお待ちください\n\nイベント\n\n参加者\n\nトーナメント表\n\nアナウンス\n\n新規登録\nログイン\nイベントをさがす\nXrossStars\n日本\n第11回 クロスタくろがねCS\n人気のゲーム\nポケモンカードゲーム\nONE ",
+      "raw_json": {
+        "id": "xueNT",
+        "title": "第11回 クロスタくろがねCS",
+        "region": "JP",
+        "useDetailEntryMenu": false,
+        "useMultiPhaseTournament": false,
+        "publicStatus": "PUBLIC",
+        "status": "OPENED",
+        "useExternalSiteForEntry": false,
+        "advertisementDisabled": false,
+        "__typename": "Competition"
+      },
+      "first_seen": "2026-12-05T06:57:24.313941+09:00",
+      "last_updated": "2026-12-05T06:57:24.313941+09:00",
       "seq": 0
     },
     "2UwTA": {
@@ -5763,7 +5803,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-23T19:40:07.801332+09:00",
-      "last_updated": "2026-12-04T23:00:51.684995+09:00",
+      "last_updated": "2026-12-05T06:57:24.313941+09:00",
       "seq": 0
     },
     "pvAL3": {
@@ -5799,7 +5839,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-01T13:36:44.523551+09:00",
-      "last_updated": "2026-12-04T23:00:51.684995+09:00",
+      "last_updated": "2026-12-05T06:57:24.313941+09:00",
       "seq": 0
     },
     "Y4lin": {
@@ -5835,7 +5875,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-17T23:16:50.279777+09:00",
-      "last_updated": "2026-12-04T23:00:51.684995+09:00",
+      "last_updated": "2026-12-05T06:57:24.313941+09:00",
       "seq": 0
     },
     "CRN81": {
@@ -5872,7 +5912,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-02T08:43:10.002992+09:00",
-      "last_updated": "2026-12-04T23:00:51.684995+09:00",
+      "last_updated": "2026-12-05T06:57:24.313941+09:00",
       "seq": 0
     },
     "R1nzg": {
@@ -5908,7 +5948,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-17T23:16:50.279777+09:00",
-      "last_updated": "2026-12-04T23:00:51.684995+09:00",
+      "last_updated": "2026-12-05T06:57:24.313941+09:00",
       "seq": 0
     },
     "oykgt": {
@@ -5944,7 +5984,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-22T18:40:44.135247+09:00",
-      "last_updated": "2026-12-04T23:00:51.684995+09:00",
+      "last_updated": "2026-12-05T06:57:24.313941+09:00",
       "seq": 0
     },
     "wtL9e": {
@@ -5980,7 +6020,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-23T19:40:07.801332+09:00",
-      "last_updated": "2026-12-04T23:00:51.684995+09:00",
+      "last_updated": "2026-12-05T06:57:24.313941+09:00",
       "seq": 0
     },
     "eIhAk": {
@@ -6016,7 +6056,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-03T09:17:41.100527+09:00",
-      "last_updated": "2026-12-04T23:00:51.684995+09:00",
+      "last_updated": "2026-12-05T06:57:24.313941+09:00",
       "seq": 0
     },
     "7Zy0U": {
@@ -6045,17 +6085,14 @@
       "raw_json": {
         "id": "7Zy0U",
         "title": "第37回︎🌟1部:ぽたくCS︎",
-        "region": "JP",
-        "useDetailEntryMenu": false,
+        "status": "OPENED",
         "useMultiPhaseTournament": false,
         "publicStatus": "PUBLIC",
-        "status": "OPENED",
-        "useExternalSiteForEntry": false,
-        "advertisementDisabled": false,
+        "region": "JP",
         "__typename": "Competition"
       },
       "first_seen": "2026-12-04T23:00:51.684995+09:00",
-      "last_updated": "2026-12-04T23:00:51.684995+09:00",
+      "last_updated": "2026-12-05T06:57:24.313941+09:00",
       "seq": 0
     },
     "LJnrB": {
@@ -6091,7 +6128,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-19T19:10:27.210966+09:00",
-      "last_updated": "2026-12-04T23:00:51.684995+09:00",
+      "last_updated": "2026-12-05T06:57:24.313941+09:00",
       "seq": 0
     },
     "sDLCW": {
@@ -6127,7 +6164,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-23T03:25:54.881742+09:00",
-      "last_updated": "2026-12-04T23:00:51.684995+09:00",
+      "last_updated": "2026-12-05T06:57:24.313941+09:00",
       "seq": 0
     },
     "Avj2H": {
@@ -6199,7 +6236,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-02T22:22:47.801906+09:00",
-      "last_updated": "2026-12-04T23:00:51.684995+09:00",
+      "last_updated": "2026-12-05T06:57:24.313941+09:00",
       "seq": 0
     },
     "Nawxx": {
@@ -6235,7 +6272,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-24T15:54:50.624608+09:00",
-      "last_updated": "2026-12-04T23:00:51.684995+09:00",
+      "last_updated": "2026-12-05T06:57:24.313941+09:00",
       "seq": 0
     },
     "KrpEt": {
@@ -6264,17 +6301,14 @@
       "raw_json": {
         "id": "KrpEt",
         "title": "第37回︎🌟2部:ぽたくCS︎",
-        "region": "JP",
-        "useDetailEntryMenu": false,
+        "status": "OPENED",
         "useMultiPhaseTournament": false,
         "publicStatus": "PUBLIC",
-        "status": "OPENED",
-        "useExternalSiteForEntry": false,
-        "advertisementDisabled": false,
+        "region": "JP",
         "__typename": "Competition"
       },
       "first_seen": "2026-12-04T23:00:51.684995+09:00",
-      "last_updated": "2026-12-04T23:00:51.684995+09:00",
+      "last_updated": "2026-12-05T06:57:24.313941+09:00",
       "seq": 0
     },
     "RTrMJ": {
@@ -6310,7 +6344,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-30T20:27:20.675864+09:00",
-      "last_updated": "2026-12-04T23:00:51.684995+09:00",
+      "last_updated": "2026-12-05T06:57:24.313941+09:00",
       "seq": 1
     },
     "Pogvt": {
@@ -6346,7 +6380,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-20T04:27:50.368180+09:00",
-      "last_updated": "2026-12-04T23:00:51.684995+09:00",
+      "last_updated": "2026-12-05T06:57:24.313941+09:00",
       "seq": 0
     },
     "rkrv8": {
@@ -6382,7 +6416,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-23T03:25:54.881742+09:00",
-      "last_updated": "2026-12-04T23:00:51.684995+09:00",
+      "last_updated": "2026-12-05T06:57:24.313941+09:00",
       "seq": 0
     },
     "5wRQR": {
@@ -6418,7 +6452,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-23T03:25:54.881742+09:00",
-      "last_updated": "2026-12-04T23:00:51.684995+09:00",
+      "last_updated": "2026-12-05T06:57:24.313941+09:00",
       "seq": 0
     },
     "BsNkJ": {
@@ -6454,7 +6488,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-01T13:36:44.523551+09:00",
-      "last_updated": "2026-12-04T23:00:51.684995+09:00",
+      "last_updated": "2026-12-05T06:57:24.313941+09:00",
       "seq": 0
     },
     "Q3g0B": {
@@ -6490,7 +6524,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-08-26T23:01:21.797504+09:00",
-      "last_updated": "2026-12-04T23:00:51.684995+09:00",
+      "last_updated": "2026-12-05T06:57:24.313941+09:00",
       "seq": 2
     },
     "YpLMf": {
@@ -6526,7 +6560,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-04T12:04:33.291976+09:00",
-      "last_updated": "2026-12-04T23:00:51.684995+09:00",
+      "last_updated": "2026-12-05T06:57:24.313941+09:00",
       "seq": 0
     },
     "UmmZh": {
@@ -6562,7 +6596,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-15T21:39:29.967632+09:00",
-      "last_updated": "2026-12-04T23:00:51.684995+09:00",
+      "last_updated": "2026-12-05T06:57:24.313941+09:00",
       "seq": 0
     },
     "1T2ww": {
@@ -6598,7 +6632,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-14T03:29:03.243195+09:00",
-      "last_updated": "2026-12-04T23:00:51.684995+09:00",
+      "last_updated": "2026-12-05T06:57:24.313941+09:00",
       "seq": 0
     },
     "Fg4DL": {
@@ -6634,7 +6668,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-23T19:40:07.801332+09:00",
-      "last_updated": "2026-12-04T23:00:51.684995+09:00",
+      "last_updated": "2026-12-05T06:57:24.313941+09:00",
       "seq": 0
     },
     "zGrd4": {
@@ -6670,7 +6704,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-15T21:39:29.967632+09:00",
-      "last_updated": "2026-12-04T23:00:51.684995+09:00",
+      "last_updated": "2026-12-05T06:57:24.313941+09:00",
       "seq": 0
     },
     "QIt25": {
@@ -6706,7 +6740,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-23T19:40:07.801332+09:00",
-      "last_updated": "2026-12-04T23:00:51.684995+09:00",
+      "last_updated": "2026-12-05T06:57:24.313941+09:00",
       "seq": 0
     }
   }
