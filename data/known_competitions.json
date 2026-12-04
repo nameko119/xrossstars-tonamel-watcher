@@ -2,19 +2,30 @@
   "meta": {
     "schema_version": 1,
     "note": "初回実行時にTonamel掲載中の大会がここへ書き込まれます。空のままにしておいてください。",
-    "last_run": "2026-12-04T12:04:34.494614+09:00",
-    "count": 182,
+    "last_run": "2026-12-04T23:00:51.706795+09:00",
+    "count": 184,
     "last_run_info": {
-      "list_count": 30,
-      "api_hit": 30,
-      "new": 1,
+      "list_count": 32,
+      "api_hit": 32,
+      "new": 2,
       "changed": 0,
       "notify": {
-        "mode": "sent",
-        "sent": 1,
-        "delivered_pending": false
+        "mode": "deferred",
+        "pending": {
+          "seed": null,
+          "new": 2,
+          "changed": 0
+        }
       },
       "errors": []
+    },
+    "pending": {
+      "seed": null,
+      "new": [
+        "7Zy0U",
+        "KrpEt"
+      ],
+      "changed": []
     }
   },
   "competitions": {
@@ -5529,14 +5540,14 @@
       "raw_json": {
         "id": "aVGwN",
         "title": "ぽよクロ杯inぽよんまる",
-        "status": "OPENED",
+        "status": "CLOSED",
         "useMultiPhaseTournament": false,
         "publicStatus": "PUBLIC",
         "region": "JP",
         "__typename": "Competition"
       },
       "first_seen": "2026-12-03T09:17:41.100527+09:00",
-      "last_updated": "2026-12-04T12:04:33.291976+09:00",
+      "last_updated": "2026-12-04T23:00:51.684995+09:00",
       "seq": 0
     },
     "JPwj8": {
@@ -5572,7 +5583,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-11T18:14:30.582484+09:00",
-      "last_updated": "2026-12-04T12:04:33.291976+09:00",
+      "last_updated": "2026-12-04T23:00:51.684995+09:00",
       "seq": 0
     },
     "KOpwA": {
@@ -5608,7 +5619,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-30T04:09:07.441752+09:00",
-      "last_updated": "2026-12-04T12:04:33.291976+09:00",
+      "last_updated": "2026-12-04T23:00:51.684995+09:00",
       "seq": 0
     },
     "LKMvQ": {
@@ -5644,7 +5655,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-20T18:56:37.190232+09:00",
-      "last_updated": "2026-12-04T12:04:33.291976+09:00",
+      "last_updated": "2026-12-04T23:00:51.684995+09:00",
       "seq": 0
     },
     "jsIvs": {
@@ -5680,7 +5691,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-02T08:43:10.002992+09:00",
-      "last_updated": "2026-12-04T12:04:33.291976+09:00",
+      "last_updated": "2026-12-04T23:00:51.684995+09:00",
       "seq": 0
     },
     "ZPYpT": {
@@ -5716,7 +5727,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-08T03:40:33.629149+09:00",
-      "last_updated": "2026-12-04T12:04:33.291976+09:00",
+      "last_updated": "2026-12-04T23:00:51.684995+09:00",
       "seq": 0
     },
     "2UwTA": {
@@ -5752,7 +5763,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-23T19:40:07.801332+09:00",
-      "last_updated": "2026-12-04T12:04:33.291976+09:00",
+      "last_updated": "2026-12-04T23:00:51.684995+09:00",
       "seq": 0
     },
     "pvAL3": {
@@ -5788,7 +5799,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-01T13:36:44.523551+09:00",
-      "last_updated": "2026-12-04T12:04:33.291976+09:00",
+      "last_updated": "2026-12-04T23:00:51.684995+09:00",
       "seq": 0
     },
     "Y4lin": {
@@ -5824,7 +5835,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-17T23:16:50.279777+09:00",
-      "last_updated": "2026-12-04T12:04:33.291976+09:00",
+      "last_updated": "2026-12-04T23:00:51.684995+09:00",
       "seq": 0
     },
     "CRN81": {
@@ -5861,7 +5872,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-02T08:43:10.002992+09:00",
-      "last_updated": "2026-12-04T12:04:33.291976+09:00",
+      "last_updated": "2026-12-04T23:00:51.684995+09:00",
       "seq": 0
     },
     "R1nzg": {
@@ -5897,7 +5908,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-17T23:16:50.279777+09:00",
-      "last_updated": "2026-12-04T12:04:33.291976+09:00",
+      "last_updated": "2026-12-04T23:00:51.684995+09:00",
       "seq": 0
     },
     "oykgt": {
@@ -5933,7 +5944,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-22T18:40:44.135247+09:00",
-      "last_updated": "2026-12-04T12:04:33.291976+09:00",
+      "last_updated": "2026-12-04T23:00:51.684995+09:00",
       "seq": 0
     },
     "wtL9e": {
@@ -5969,7 +5980,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-23T19:40:07.801332+09:00",
-      "last_updated": "2026-12-04T12:04:33.291976+09:00",
+      "last_updated": "2026-12-04T23:00:51.684995+09:00",
       "seq": 0
     },
     "eIhAk": {
@@ -6005,7 +6016,46 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-03T09:17:41.100527+09:00",
-      "last_updated": "2026-12-04T12:04:33.291976+09:00",
+      "last_updated": "2026-12-04T23:00:51.684995+09:00",
+      "seq": 0
+    },
+    "7Zy0U": {
+      "id": "7Zy0U",
+      "url": "https://tonamel.com/competition/7Zy0U",
+      "title": "第37回︎🌟1部:ぽたくCS︎",
+      "start_at": "2026-12-13T11:00:00+09:00",
+      "end_at": null,
+      "start_date": "2026-12-13",
+      "format": "オフライン",
+      "venue": "トレカ侍2号店",
+      "address": "東京都豊島区東池袋1-32-5 大熊ビル4階",
+      "organizer": "ななめ会議",
+      "entry_fee": "",
+      "capacity": "32人",
+      "entry_period": "2026/12/05(土) 21:00 〜",
+      "image_url": "https://img.tonamel.com/c!/f=webp:auto,w=512,h=288,a=2/upload_images/organize_competition/nHqrM/989300f703871cd1ad2e5c6a82f5c26be2b30cd672b94201604bd49763a30e6f.png",
+      "prefecture": "東京都",
+      "region": "関東",
+      "capacity_num": 32,
+      "fee_num": null,
+      "is_online": false,
+      "source": "detail",
+      "detail_version": 3,
+      "raw_text": "第37回︎🌟1部:ぽたくCS︎\n主催：\nななめ会議\nXrossStars\nイベント開始予定\n2026/12/13(日) 11:00 〜\nトーナメント形式\nスイスドロー\n参加枠の上限\n32人\n参加枠の上限を超えた場合\nエントリー先着順\n支払い済みになった順に参加が自動的に確定します。\n開催形式\nオフライン\nイベント詳細\n\n\n\n\n〇挨拶\n\n初めまして🌟\n\n運営のなな(@nnisg_hb03)と申します。\n\nCR推し⇒だるさん👼🏻‎\n\nぶいすぽ推し⇒小森めと\n\n\n\n\n推しのカード使いながら大会出たいよねぇ！？クロススターズ楽しいよね？！\n\nモチベ維持したいよね？！\n\nって感じで運営させて頂いてます😊\n\nこれを機に初めてカードゲームをする方も気軽にご参加頂ければ嬉しいです！\n\n\n\n\n〇運営アカウント\n\nなな(@nnisg_hb03)のフォローをお願いいたします。\n\n何かあった際はこちらから連絡をさせていただく場合がございます。\n\n\n\n\n〇参加費\n\n1500円(現金のみになります)\n\nなるべくぴったりでお持ちください。\n\n\n\n\n〇大会キャンセル方法\n\nトナメルよりキャンセルしてください。\n\nやり方が分からない方は運営のXまでご連絡いただければと思います🙇🏻‍♀️‪‪\n\n\n\n\n※前日の18:00を過ぎてのキャンセルは当日キャンセル扱いとさせていただきます。その場合は参加費をお支払いして頂きますのでご了承ください。\n\n※時間をすぎてキャンセルする場合は1度ご連絡を頂けると幸いです。無断キャンセルの場合は、今後 なな が行う全ての大会に参加をご遠慮していただきますのでご了承ください。\n\n\n\n\n〇大会出禁プレイヤー\n\nディボ:トナメルID tqTAU\n\n黒狐:トナメルID yej2w\n\n\n\n\n\n\n\n〇持ち物\n\n・大会で使用するデッキ\n\n・ダメージ計算ができるもの(スマホ❌)\n\n・予備スリーブ\n\n\n\n\n〇大会内容\n\nBO3(フルマッチ)の大会を行います。\n\n最大5回戦のスイスドロー\n\n\n\n\n11:10-11:30 大会受付\n\n11:35-12:10 1回戦と開会式\n\n12:15-12:50 2回戦\n\n12:55-13:30 3回戦\n\n13:35-14:10 4回戦\n\n14:15-14:50 5回戦\n\n\n\n\n〇大会景品(32人満員の場合です)\n\n\n\n\n1位:12000円相当のカード\n\n\n\n\n2位:7000円相当のカード\n\n\n\n\n3位から、4勝1敗の方全員(オポの上から順に選択してもらいます)5000円相当のカード\n\n\n\n\n\n\n\n※参加人数で景品は前後します。ご了承ください。\n\n※ランキングはオポ順に反映されます。\n\n\n\n\n※景品の譲渡・販売は禁止です。\n\n\n\n\n\n\n\n〇注意事項\n\n•中には初めてのカードゲームです。って方もいると思いますので、紳士的な態度を心がけるようお願いします。\n\n紳士的ではない態度を見受けられた際は途中退場していただく場合もございます。\n\n\n\n\n・当日の様子を撮影しTwitter(X)に投稿する場合がございます。その際はモザイク等させていただきます。\n\n\n\n\n•入賞した方にはデッキ撮影をお願いします。\n\n\n\n\n•遅刻などある場合はDMにてご連絡ください\n\n\n\n\n\n\n\n○喫煙について\n\n当ビルの周りや下で吸わないようお願いします。喫煙所まで行っていただくようお願い致します。\n\n続きを読む\n開催場所\nトレカ侍2号店\n東京都豊島区東池袋1-32-5 大熊ビル4階\nシェア\nイベントID\n7Zy0U\n\nイベントに参加\n\nエントリー\n募集人数\n0/32人\n支",
+      "raw_json": {
+        "id": "7Zy0U",
+        "title": "第37回︎🌟1部:ぽたくCS︎",
+        "region": "JP",
+        "useDetailEntryMenu": false,
+        "useMultiPhaseTournament": false,
+        "publicStatus": "PUBLIC",
+        "status": "OPENED",
+        "useExternalSiteForEntry": false,
+        "advertisementDisabled": false,
+        "__typename": "Competition"
+      },
+      "first_seen": "2026-12-04T23:00:51.684995+09:00",
+      "last_updated": "2026-12-04T23:00:51.684995+09:00",
       "seq": 0
     },
     "LJnrB": {
@@ -6041,7 +6091,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-19T19:10:27.210966+09:00",
-      "last_updated": "2026-12-04T12:04:33.291976+09:00",
+      "last_updated": "2026-12-04T23:00:51.684995+09:00",
       "seq": 0
     },
     "sDLCW": {
@@ -6077,7 +6127,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-23T03:25:54.881742+09:00",
-      "last_updated": "2026-12-04T12:04:33.291976+09:00",
+      "last_updated": "2026-12-04T23:00:51.684995+09:00",
       "seq": 0
     },
     "Avj2H": {
@@ -6149,7 +6199,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-02T22:22:47.801906+09:00",
-      "last_updated": "2026-12-04T12:04:33.291976+09:00",
+      "last_updated": "2026-12-04T23:00:51.684995+09:00",
       "seq": 0
     },
     "Nawxx": {
@@ -6185,7 +6235,46 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-24T15:54:50.624608+09:00",
-      "last_updated": "2026-12-04T12:04:33.291976+09:00",
+      "last_updated": "2026-12-04T23:00:51.684995+09:00",
+      "seq": 0
+    },
+    "KrpEt": {
+      "id": "KrpEt",
+      "url": "https://tonamel.com/competition/KrpEt",
+      "title": "第37回︎🌟2部:ぽたくCS︎",
+      "start_at": "2026-12-13T16:10:00+09:00",
+      "end_at": null,
+      "start_date": "2026-12-13",
+      "format": "オフライン",
+      "venue": "トレカ侍2号店",
+      "address": "東京都豊島区東池袋1-32-5 大熊ビル4階",
+      "organizer": "ななめ会議",
+      "entry_fee": "",
+      "capacity": "32人",
+      "entry_period": "2026/12/05(土) 21:00 〜",
+      "image_url": "https://img.tonamel.com/c!/f=webp:auto,w=512,h=288,a=2/upload_images/organize_competition/nHqrM/c7ce3587d4c41adde4a7d31231d5dd9ea76f60cd15a5c9a53e25317a271eaf77.png",
+      "prefecture": "東京都",
+      "region": "関東",
+      "capacity_num": 32,
+      "fee_num": null,
+      "is_online": false,
+      "source": "detail",
+      "detail_version": 3,
+      "raw_text": "第37回︎🌟2部:ぽたくCS︎\n主催：\nななめ会議\nXrossStars\nイベント開始予定\n2026/12/13(日) 16:10 〜\nトーナメント形式\nスイスドロー\n参加枠の上限\n32人\n参加枠の上限を超えた場合\nエントリー先着順\n支払い済みになった順に参加が自動的に確定します。\n開催形式\nオフライン\nイベント詳細\n\n\n\n\n〇挨拶\n\n初めまして🌟\n\n運営のなな(@nnisg_hb03)と申します。\n\nCR推し⇒だるさん👼🏻‎\n\nぶいすぽ推し⇒小森めと\n\n\n\n\n推しのカード使いながら大会出たいよねぇ！？クロススターズ楽しいよね？！\n\nモチベ維持したいよね？！\n\nって感じで定期開催で運営させて頂いてます😊\n\nこれを機に初めてカードゲームをする方も気軽にご参加頂ければ嬉しいです！\n\n\n\n\n〇運営アカウント\n\nなな(@nnisg_hb03)のフォローをお願いいたします。\n\n何かあった際はこちらから連絡をさせていただく場合がございます。\n\n\n\n\n〇参加費\n\n1500円(現金のみになります)\n\n\n\n\n〇大会キャンセル方法\n\nトナメルよりキャンセルしてください。\n\nやり方が分からない方は運営のXまでご連絡いただければと思います🙇🏻‍♀️‪‪\n\n\n\n\n\n\n\n※前日の18:00を過ぎてのキャンセルは当日キャンセル扱いとさせていただきます。その場合は参加費をお支払いして頂きますのでご了承ください。\n\n※時間を過ぎてのキャンセルする場合は1度ご連絡を頂けると幸いです。無断キャンセルの場合は、今後 なな が行う全ての大会に参加をご遠慮していただく可能性がございますのでご了承ください。\n\n\n\n\n〇大会出禁プレイヤー\n\nディボ:トナメルID tqTAU\n\n黒狐:トナメルID yej2w\n\n\n\n\n〇持ち物\n\n・大会で使用するデッキ\n\n・ダメージ計算ができるもの(スマホ❌)\n\n・予備スリーブ\n\n\n\n\n〇大会内容\n\nBO3(フルマッチ)の大会を行います。\n\n最大5回戦のスイスドロー\n\n\n\n\n15:40-16:10 大会受付\n\n16:20-16:55 1回戦と開会式\n\n17:00-17:35 2回戦\n\n17:40-18:15 3回戦\n\n18:20-19:55 4回戦\n\n19:00-19:35 5回戦\n\n\n\n\n〇大会景品(32人満員の場合です)\n\n\n\n\n1位:12000円相当のカード\n\n\n\n\n2位:7000円相当のカード\n\n\n\n\n3位以下の、4勝1敗全員(オポの上から順番に選択してもらいます)5000円相当のカード\n\n\n\n\n※参加人数で景品は前後します。ご了承ください。\n\n※ランキングはオポ順になります。\n\n\n\n\n※景品の譲渡・販売は禁止です。\n\n\n\n\n\n\n\n〇注意事項\n\n•中には初めてのカードゲームです。って方もいると思いますので、紳士的な態度を心がけるようお願いします。\n\n紳士的ではない態度を見受けられた際は途中退場していただく場合もございます。\n\n\n\n\n・当日の様子を撮影しTwitter(X)に投稿する場合がございます。その際はモザイク等させていただきます。\n\n\n\n\n•入賞した方にはデッキ撮影をお願いします。\n\n\n\n\n•遅刻などある場合はDMにてご連絡ください\n\n\n\n\n\n\n\n○喫煙について\n\n当ビルの周りや下で吸わないようお願いします。喫煙所まで行っていただくようお願い致します。\n\n続きを読む\n開催場所\nトレカ侍2号店\n東京都豊島区東池袋1-32-5 大熊ビル4階\nシェア\nイベントID\nKrpEt\n\nイベントに参加\n\nエントリー\n募集人数\n0/32人\n支払い済み人数\n0/32",
+      "raw_json": {
+        "id": "KrpEt",
+        "title": "第37回︎🌟2部:ぽたくCS︎",
+        "region": "JP",
+        "useDetailEntryMenu": false,
+        "useMultiPhaseTournament": false,
+        "publicStatus": "PUBLIC",
+        "status": "OPENED",
+        "useExternalSiteForEntry": false,
+        "advertisementDisabled": false,
+        "__typename": "Competition"
+      },
+      "first_seen": "2026-12-04T23:00:51.684995+09:00",
+      "last_updated": "2026-12-04T23:00:51.684995+09:00",
       "seq": 0
     },
     "RTrMJ": {
@@ -6221,7 +6310,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-30T20:27:20.675864+09:00",
-      "last_updated": "2026-12-04T12:04:33.291976+09:00",
+      "last_updated": "2026-12-04T23:00:51.684995+09:00",
       "seq": 1
     },
     "Pogvt": {
@@ -6257,7 +6346,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-20T04:27:50.368180+09:00",
-      "last_updated": "2026-12-04T12:04:33.291976+09:00",
+      "last_updated": "2026-12-04T23:00:51.684995+09:00",
       "seq": 0
     },
     "rkrv8": {
@@ -6293,7 +6382,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-23T03:25:54.881742+09:00",
-      "last_updated": "2026-12-04T12:04:33.291976+09:00",
+      "last_updated": "2026-12-04T23:00:51.684995+09:00",
       "seq": 0
     },
     "5wRQR": {
@@ -6329,7 +6418,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-23T03:25:54.881742+09:00",
-      "last_updated": "2026-12-04T12:04:33.291976+09:00",
+      "last_updated": "2026-12-04T23:00:51.684995+09:00",
       "seq": 0
     },
     "BsNkJ": {
@@ -6365,7 +6454,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-01T13:36:44.523551+09:00",
-      "last_updated": "2026-12-04T12:04:33.291976+09:00",
+      "last_updated": "2026-12-04T23:00:51.684995+09:00",
       "seq": 0
     },
     "Q3g0B": {
@@ -6401,7 +6490,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-08-26T23:01:21.797504+09:00",
-      "last_updated": "2026-12-04T12:04:33.291976+09:00",
+      "last_updated": "2026-12-04T23:00:51.684995+09:00",
       "seq": 2
     },
     "YpLMf": {
@@ -6430,17 +6519,14 @@
       "raw_json": {
         "id": "YpLMf",
         "title": "フラトラ杯 Vol.2",
-        "region": "JP",
-        "useDetailEntryMenu": false,
+        "status": "OPENED",
         "useMultiPhaseTournament": false,
         "publicStatus": "PUBLIC",
-        "status": "OPENED",
-        "useExternalSiteForEntry": false,
-        "advertisementDisabled": false,
+        "region": "JP",
         "__typename": "Competition"
       },
       "first_seen": "2026-12-04T12:04:33.291976+09:00",
-      "last_updated": "2026-12-04T12:04:33.291976+09:00",
+      "last_updated": "2026-12-04T23:00:51.684995+09:00",
       "seq": 0
     },
     "UmmZh": {
@@ -6476,7 +6562,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-15T21:39:29.967632+09:00",
-      "last_updated": "2026-12-04T12:04:33.291976+09:00",
+      "last_updated": "2026-12-04T23:00:51.684995+09:00",
       "seq": 0
     },
     "1T2ww": {
@@ -6512,7 +6598,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-14T03:29:03.243195+09:00",
-      "last_updated": "2026-12-04T12:04:33.291976+09:00",
+      "last_updated": "2026-12-04T23:00:51.684995+09:00",
       "seq": 0
     },
     "Fg4DL": {
@@ -6548,7 +6634,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-23T19:40:07.801332+09:00",
-      "last_updated": "2026-12-04T12:04:33.291976+09:00",
+      "last_updated": "2026-12-04T23:00:51.684995+09:00",
       "seq": 0
     },
     "zGrd4": {
@@ -6584,7 +6670,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-15T21:39:29.967632+09:00",
-      "last_updated": "2026-12-04T12:04:33.291976+09:00",
+      "last_updated": "2026-12-04T23:00:51.684995+09:00",
       "seq": 0
     },
     "QIt25": {
@@ -6620,7 +6706,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-23T19:40:07.801332+09:00",
-      "last_updated": "2026-12-04T12:04:33.291976+09:00",
+      "last_updated": "2026-12-04T23:00:51.684995+09:00",
       "seq": 0
     }
   }

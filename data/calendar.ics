@@ -2577,6 +2577,21 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:tonamel-7Zy0U@xrossstars-watcher
+DTSTAMP:20261204T140051Z
+SEQUENCE:0
+DTSTART:20261213T020000Z
+DTEND:20261213T060000Z
+SUMMARY:第37回︎🌟1部:ぽたくCS︎
+DESCRIPTION:会場: オフライン / トレカ侍2号店\n主催: なな
+ め会議\n定員: 32人\nエントリー期間: 2026/12/05(土) 21:00 〜
+ \n\nhttps://tonamel.com/competition/7Zy0U
+URL:https://tonamel.com/competition/7Zy0U
+LOCATION:トレカ侍2号店
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:tonamel-LJnrB@xrossstars-watcher
 DTSTAMP:20261119T101027Z
 SEQUENCE:0
@@ -2654,6 +2669,21 @@ DESCRIPTION:会場: オフライン / 静岡市南部生涯学習センタ
  期間: 2026/11/27(金) 10:00 〜\n\nhttps://tonamel.com/competition/Nawxx
 URL:https://tonamel.com/competition/Nawxx
 LOCATION:静岡市南部生涯学習センター　第3集会室
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tonamel-KrpEt@xrossstars-watcher
+DTSTAMP:20261204T140051Z
+SEQUENCE:0
+DTSTART:20261213T071000Z
+DTEND:20261213T111000Z
+SUMMARY:第37回︎🌟2部:ぽたくCS︎
+DESCRIPTION:会場: オフライン / トレカ侍2号店\n主催: なな
+ め会議\n定員: 32人\nエントリー期間: 2026/12/05(土) 21:00 〜
+ \n\nhttps://tonamel.com/competition/KrpEt
+URL:https://tonamel.com/competition/KrpEt
+LOCATION:トレカ侍2号店
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
