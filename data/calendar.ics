@@ -2500,6 +2500,21 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:tonamel-o9dJ6@xrossstars-watcher
+DTSTAMP:20261205T141210Z
+SEQUENCE:0
+DTSTART:20261212T020000Z
+DTEND:20261212T060000Z
+SUMMARY:MINT カジュアル大会
+DESCRIPTION:会場: オフライン / ミント沖縄店\n主催: ミント
+ 沖縄店\n定員: 16人\nエントリー期間: 2026/12/05(土) 18:00 〜
+ \n\nhttps://tonamel.com/competition/o9dJ6
+URL:https://tonamel.com/competition/o9dJ6
+LOCATION:ミント沖縄店
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:tonamel-Y4lin@xrossstars-watcher
 DTSTAMP:20261117T141650Z
 SEQUENCE:0
@@ -2822,6 +2837,21 @@ DESCRIPTION:会場: オフライン\n主催: Japan TCG Center吉祥寺駅
  \n\nhttps://tonamel.com/competition/UmmZh
 URL:https://tonamel.com/competition/UmmZh
 LOCATION:オフライン
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tonamel-qN2s5@xrossstars-watcher
+DTSTAMP:20261205T141210Z
+SEQUENCE:0
+DTSTART:20270110T020000Z
+DTEND:20270110T060000Z
+SUMMARY:藤沢杯（クロスタ制限杯）
+DESCRIPTION:会場: オフライン / TSUTAYA Trading Card 戸塚\n主催: 
+ 藤沢杯（クロスタ制限杯）\n定員: 32人\nエントリー期間
+ : 2026/12/05(土) 05:00 〜\n\nhttps://tonamel.com/competition/qN2s5
+URL:https://tonamel.com/competition/qN2s5
+LOCATION:TSUTAYA Trading Card 戸塚
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
