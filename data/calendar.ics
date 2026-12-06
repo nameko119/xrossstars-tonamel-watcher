@@ -2811,6 +2811,21 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:tonamel-5KFcg@xrossstars-watcher
+DTSTAMP:20261206T141936Z
+SEQUENCE:0
+DTSTART:20261227T040000Z
+DTEND:20261227T080000Z
+SUMMARY:X-CUP
+DESCRIPTION:会場: オフライン / ブックオフプラス福岡糸島
+ 店@トレカ館\n主催: X-CUP\n定員: 16人\nエントリー期間: 202
+ 6/12/06(日) 18:00 〜\n\nhttps://tonamel.com/competition/5KFcg
+URL:https://tonamel.com/competition/5KFcg
+LOCATION:ブックオフプラス福岡糸島店@トレカ館
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:tonamel-YpLMf@xrossstars-watcher
 DTSTAMP:20261204T030433Z
 SEQUENCE:0
@@ -2837,6 +2852,21 @@ DESCRIPTION:会場: オフライン\n主催: Japan TCG Center吉祥寺駅
  \n\nhttps://tonamel.com/competition/UmmZh
 URL:https://tonamel.com/competition/UmmZh
 LOCATION:オフライン
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tonamel-NS6Dj@xrossstars-watcher
+DTSTAMP:20261206T141936Z
+SEQUENCE:0
+DTSTART:20270103T040000Z
+DTEND:20270103T080000Z
+SUMMARY:第12回 クロスタくろがねCS
+DESCRIPTION:会場: オフライン / G-PROJECT黒崎本店\n主催: G-PROJ
+ ECT\n参加費: 500円\n定員: 16人\nエントリー期間: 2026/12/06(
+ 日) 14:00 〜\n\nhttps://tonamel.com/competition/NS6Dj
+URL:https://tonamel.com/competition/NS6Dj
+LOCATION:G-PROJECT黒崎本店
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2913,6 +2943,21 @@ DESCRIPTION:会場: オフライン / フルコンプ福岡天神店\n主
  〜\n\nhttps://tonamel.com/competition/QIt25
 URL:https://tonamel.com/competition/QIt25
 LOCATION:フルコンプ福岡天神店
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tonamel-GOf34@xrossstars-watcher
+DTSTAMP:20261206T141936Z
+SEQUENCE:0
+DTSTART:20270207T040000Z
+DTEND:20270207T080000Z
+SUMMARY:第13回 クロスタくろがねCS
+DESCRIPTION:会場: オフライン / G-PROJECT黒崎本店\n主催: G-PROJ
+ ECT\n参加費: 500円\n定員: 16人\nエントリー期間: 2026/12/06(
+ 日) 14:00 〜\n\nhttps://tonamel.com/competition/GOf34
+URL:https://tonamel.com/competition/GOf34
+LOCATION:G-PROJECT黒崎本店
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
