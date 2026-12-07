@@ -2500,6 +2500,21 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:tonamel-CcPtX@xrossstars-watcher
+DTSTAMP:20261207T112245Z
+SEQUENCE:0
+DTSTART:20261209T110000Z
+DTEND:20261209T150000Z
+SUMMARY:【12/9】平日クロスタ交流会「寄り道クロスタ部」
+DESCRIPTION:会場: オフライン / TSUTAYA AVクラブ 大塚台店\n主
+ 催: 宮崎クロスタ部\n定員: 16人\nエントリー期間: 2026/12/
+ 07(月) 11:00 〜\n\nhttps://tonamel.com/competition/CcPtX
+URL:https://tonamel.com/competition/CcPtX
+LOCATION:TSUTAYA AVクラブ 大塚台店
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:tonamel-o9dJ6@xrossstars-watcher
 DTSTAMP:20261205T141210Z
 SEQUENCE:0
@@ -2852,6 +2867,38 @@ DESCRIPTION:会場: オフライン\n主催: Japan TCG Center吉祥寺駅
  \n\nhttps://tonamel.com/competition/UmmZh
 URL:https://tonamel.com/competition/UmmZh
 LOCATION:オフライン
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tonamel-GIPsO@xrossstars-watcher
+DTSTAMP:20261207T112245Z
+SEQUENCE:0
+DTSTART:20261228T050000Z
+DTEND:20261228T090000Z
+SUMMARY:クロススターズ「Ignition Vortex」争奪戦
+DESCRIPTION:会場: オフライン / レプトントレカ海田店\n主
+ 催: レプトントレカ海田店\n参加費: 無料\n定員: 16人\nエ
+ ントリー期間: 2026/12/07(月) 15:00 〜\n\nhttps://tonamel.com/compe
+ tition/GIPsO
+URL:https://tonamel.com/competition/GIPsO
+LOCATION:レプトントレカ海田店
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tonamel-5ztdR@xrossstars-watcher
+DTSTAMP:20261207T112245Z
+SEQUENCE:0
+DTSTART:20261230T050000Z
+DTEND:20261230T090000Z
+SUMMARY:クロススターズ「Ignition Vortex」争奪戦
+DESCRIPTION:会場: オフライン / レプトントレカ海田店\n主
+ 催: レプトントレカ海田店\n参加費: 無料\n定員: 16人\nエ
+ ントリー期間: 2026/12/07(月) 15:00 〜\n\nhttps://tonamel.com/compe
+ tition/5ztdR
+URL:https://tonamel.com/competition/5ztdR
+LOCATION:レプトントレカ海田店
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
