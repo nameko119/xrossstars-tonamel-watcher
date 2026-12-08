@@ -2964,6 +2964,22 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:tonamel-pdKoW@xrossstars-watcher
+DTSTAMP:20261208T163317Z
+SEQUENCE:0
+DTSTART:20270117T060000Z
+DTEND:20270117T090000Z
+SUMMARY:XrossStars非公認 BOX争奪戦
+DESCRIPTION:会場: オフライン / カードボックス本の王国大
+ 垣店\n主催: カードボックス本の王国大垣店\n参加費: 500
+ 円（現金のみ）\n定員: 16人\nエントリー期間: 2026/12/09(
+ 水) 18:00 〜\n\nhttps://tonamel.com/competition/pdKoW
+URL:https://tonamel.com/competition/pdKoW
+LOCATION:カードボックス本の王国大垣店
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:tonamel-zGrd4@xrossstars-watcher
 DTSTAMP:20261115T123929Z
 SEQUENCE:0
