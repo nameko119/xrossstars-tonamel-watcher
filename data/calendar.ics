@@ -2918,6 +2918,21 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:tonamel-pmrom@xrossstars-watcher
+DTSTAMP:20261209T184946Z
+SEQUENCE:0
+DTSTART:20270109T024500Z
+DTEND:20270109T064500Z
+SUMMARY:第39回ぽたくCS︎🌟3on3︎🌟
+DESCRIPTION:会場: オフライン / 193秋葉原店\n主催: ななめ会
+ 議\n定員: 40チーム\nエントリー期間: 2026/12/12(土) 21:00 〜
+ \n\nhttps://tonamel.com/competition/pmrom
+URL:https://tonamel.com/competition/pmrom
+LOCATION:193秋葉原店
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:tonamel-qN2s5@xrossstars-watcher
 DTSTAMP:20261205T141210Z
 SEQUENCE:0
