@@ -2903,6 +2903,21 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:tonamel-QMyrP@xrossstars-watcher
+DTSTAMP:20261211T215233Z
+SEQUENCE:0
+DTSTART:20270103T034000Z
+DTEND:20270103T074000Z
+SUMMARY:第2回 しのぺん杯
+DESCRIPTION:会場: オフライン / ホビーショップShelly\n主催: 
+ しのぺん杯\n定員: 32人\nエントリー期間: 2026/12/11(金) 18:
+ 00 〜\n\nhttps://tonamel.com/competition/QMyrP
+URL:https://tonamel.com/competition/QMyrP
+LOCATION:ホビーショップShelly
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:tonamel-NS6Dj@xrossstars-watcher
 DTSTAMP:20261206T141936Z
 SEQUENCE:0
