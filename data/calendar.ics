@@ -2978,6 +2978,23 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:tonamel-tFfY3@xrossstars-watcher
+DTSTAMP:20261213T234300Z
+SEQUENCE:0
+DTSTART:20270111T050000Z
+DTEND:20270111T090000Z
+SUMMARY:【1/11開催】ふらっとクロスタ交流会【flat-工房池
+ 袋店】
+DESCRIPTION:会場: オフライン / flat-工房池袋店\n主催: flat-
+ 工房池袋店\n参加費: 500円（現金のみ）\n定員: 40人\nエ
+ ントリー期間: 2026/12/13(日) 17:00 〜\n\nhttps://tonamel.com/compe
+ tition/tFfY3
+URL:https://tonamel.com/competition/tFfY3
+LOCATION:flat-工房池袋店
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:tonamel-1T2ww@xrossstars-watcher
 DTSTAMP:20261113T182903Z
 SEQUENCE:0
