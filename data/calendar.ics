@@ -3043,6 +3043,21 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:tonamel-Hcrqv@xrossstars-watcher
+DTSTAMP:20261215T145755Z
+SEQUENCE:0
+DTSTART:20270117T050000Z
+DTEND:20270117T090000Z
+SUMMARY:ゾンビカップ　Vol.3
+DESCRIPTION:会場: オフライン / 蓮屋\n主催: ぞんび\n定員: 24
+ 人\nエントリー期間: 2026/12/17(木) 19:00 〜\n\nhttps://tonamel.c
+ om/competition/Hcrqv
+URL:https://tonamel.com/competition/Hcrqv
+LOCATION:蓮屋
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:tonamel-Fg4DL@xrossstars-watcher
 DTSTAMP:20261123T104007Z
 SEQUENCE:0
@@ -3130,6 +3145,21 @@ DESCRIPTION:会場: オフライン / コーギーアール名古屋店\n
  金) 00:00 〜\n\nhttps://tonamel.com/competition/SD0pM
 URL:https://tonamel.com/competition/SD0pM
 LOCATION:コーギーアール名古屋店
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tonamel-M4wPB@xrossstars-watcher
+DTSTAMP:20261215T145755Z
+SEQUENCE:0
+DTSTART:20280110T020000Z
+DTEND:20280110T060000Z
+SUMMARY:第8回 にこかっぷ (縛りあり)
+DESCRIPTION:会場: オフライン / ワンダーグー瑞江店\n主催: 
+ にこかっぷ\n定員: 32人\nエントリー期間: 2026/12/18(金) 19:
+ 00 〜\n\nhttps://tonamel.com/competition/M4wPB
+URL:https://tonamel.com/competition/M4wPB
+LOCATION:ワンダーグー瑞江店
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
