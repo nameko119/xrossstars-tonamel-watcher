@@ -2963,6 +2963,21 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:tonamel-M4wPB@xrossstars-watcher
+DTSTAMP:20261215T145755Z
+SEQUENCE:1
+DTSTART:20270110T020000Z
+DTEND:20270110T060000Z
+SUMMARY:第8回 にこかっぷ (縛りあり)
+DESCRIPTION:会場: オフライン / ワンダーグー瑞江店\n主催: 
+ にこかっぷ\n定員: 32人\nエントリー期間: 2026/12/18(金) 19:
+ 00 〜\n\nhttps://tonamel.com/competition/M4wPB
+URL:https://tonamel.com/competition/M4wPB
+LOCATION:ワンダーグー瑞江店
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:tonamel-qN2s5@xrossstars-watcher
 DTSTAMP:20261205T141210Z
 SEQUENCE:0
@@ -2974,6 +2989,21 @@ DESCRIPTION:会場: オフライン / TSUTAYA Trading Card 戸塚\n主催:
  : 2026/12/05(土) 05:00 〜\n\nhttps://tonamel.com/competition/qN2s5
 URL:https://tonamel.com/competition/qN2s5
 LOCATION:TSUTAYA Trading Card 戸塚
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tonamel-txHuy@xrossstars-watcher
+DTSTAMP:20261216T185155Z
+SEQUENCE:0
+DTSTART:20270111T010000Z
+DTEND:20270111T050000Z
+SUMMARY:狂人杯　#06
+DESCRIPTION:会場: オフライン / 越谷コミュニティセンター
+ 第1和室\n主催: 価格保証宣言！\n定員: 32人\nエントリー
+ 期間: 2026/12/16(水) 01:00 〜\n\nhttps://tonamel.com/competition/txHuy
+URL:https://tonamel.com/competition/txHuy
+LOCATION:越谷コミュニティセンター第1和室
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -3145,21 +3175,6 @@ DESCRIPTION:会場: オフライン / コーギーアール名古屋店\n
  金) 00:00 〜\n\nhttps://tonamel.com/competition/SD0pM
 URL:https://tonamel.com/competition/SD0pM
 LOCATION:コーギーアール名古屋店
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tonamel-M4wPB@xrossstars-watcher
-DTSTAMP:20261215T145755Z
-SEQUENCE:0
-DTSTART:20280110T020000Z
-DTEND:20280110T060000Z
-SUMMARY:第8回 にこかっぷ (縛りあり)
-DESCRIPTION:会場: オフライン / ワンダーグー瑞江店\n主催: 
- にこかっぷ\n定員: 32人\nエントリー期間: 2026/12/18(金) 19:
- 00 〜\n\nhttps://tonamel.com/competition/M4wPB
-URL:https://tonamel.com/competition/M4wPB
-LOCATION:ワンダーグー瑞江店
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
