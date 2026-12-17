@@ -3119,6 +3119,22 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:tonamel-StWlC@xrossstars-watcher
+DTSTAMP:20261217T171056Z
+SEQUENCE:0
+DTSTART:20270124T033000Z
+DTEND:20270124T073000Z
+SUMMARY:第3回　ベドチキ杯
+DESCRIPTION:会場: オフライン / トイコンプ大阪駅前第3ビル
+ 店\n主催: ベドチキ杯\n参加費: 1000円(当日受付にて徴収
+ します)\n定員: 32人\nエントリー期間: 2026/12/18(金) 21:00 
+ 〜\n\nhttps://tonamel.com/competition/StWlC
+URL:https://tonamel.com/competition/StWlC
+LOCATION:トイコンプ大阪駅前第3ビル店
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:tonamel-zGrd4@xrossstars-watcher
 DTSTAMP:20261115T123929Z
 SEQUENCE:0
