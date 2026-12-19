@@ -3072,6 +3072,21 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:tonamel-8J4Sg@xrossstars-watcher
+DTSTAMP:20261219T140125Z
+SEQUENCE:0
+DTSTART:20270116T053000Z
+DTEND:20270116T093000Z
+SUMMARY:シズクロ#03
+DESCRIPTION:会場: オフライン / 静岡市南部生涯学習センタ
+ ー　第1集会室\n主催: 茶クロス\n定員: 16人\nエントリー
+ 期間: 2027/01/01(金) 00:00 〜\n\nhttps://tonamel.com/competition/8J4Sg
+URL:https://tonamel.com/competition/8J4Sg
+LOCATION:静岡市南部生涯学習センター　第1集会室
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:tonamel-hgiKV@xrossstars-watcher
 DTSTAMP:20261214T171407Z
 SEQUENCE:0
