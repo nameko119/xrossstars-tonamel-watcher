@@ -3149,6 +3149,22 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:tonamel-VqpWO@xrossstars-watcher
+DTSTAMP:20261220T142142Z
+SEQUENCE:0
+DTSTART:20270123T030000Z
+DTEND:20270123T070000Z
+SUMMARY:第４回ひねもすCS【タッグチーム戦】
+DESCRIPTION:会場: オフライン / カードゲームショップ オレ
+ タン岡山本店\n主催: ひねもすCS\n定員: 18チーム\nエント
+ リー期間: 2026/12/20(日) 15:00 〜\n\nhttps://tonamel.com/competition
+ /VqpWO
+URL:https://tonamel.com/competition/VqpWO
+LOCATION:カードゲームショップ オレタン岡山本店
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:tonamel-StWlC@xrossstars-watcher
 DTSTAMP:20261217T171056Z
 SEQUENCE:0
