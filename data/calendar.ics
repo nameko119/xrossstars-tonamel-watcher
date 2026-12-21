@@ -2918,6 +2918,21 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:tonamel-NDVtB@xrossstars-watcher
+DTSTAMP:20261221T084513Z
+SEQUENCE:0
+DTSTART:20270102T070000Z
+DTEND:20270102T110000Z
+SUMMARY:トイコンプLimited SelectCS～【MAX2】～
+DESCRIPTION:会場: オフライン / トイコンプ岸和田店\n主催: 
+ トイコンプ岸和田店\n定員: 32人\nエントリー期間: 2026/12
+ /21(月) 15:00 〜\n\nhttps://tonamel.com/competition/NDVtB
+URL:https://tonamel.com/competition/NDVtB
+LOCATION:トイコンプ岸和田店
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:tonamel-QMyrP@xrossstars-watcher
 DTSTAMP:20261211T215233Z
 SEQUENCE:0
