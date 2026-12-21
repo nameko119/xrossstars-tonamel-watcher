@@ -2,19 +2,30 @@
   "meta": {
     "schema_version": 1,
     "note": "初回実行時にTonamel掲載中の大会がここへ書き込まれます。空のままにしておいてください。",
-    "last_run": "2026-12-21T17:45:14.643791+09:00",
-    "count": 209,
+    "last_run": "2026-12-22T05:11:06.103049+09:00",
+    "count": 211,
     "last_run_info": {
-      "list_count": 29,
-      "api_hit": 29,
-      "new": 1,
+      "list_count": 31,
+      "api_hit": 31,
+      "new": 2,
       "changed": 0,
       "notify": {
-        "mode": "sent",
-        "sent": 1,
-        "delivered_pending": false
+        "mode": "deferred",
+        "pending": {
+          "seed": null,
+          "new": 2,
+          "changed": 0
+        }
       },
       "errors": []
+    },
+    "pending": {
+      "seed": null,
+      "new": [
+        "e2OqF",
+        "pyFYB"
+      ],
+      "changed": []
     }
   },
   "competitions": {
@@ -6581,7 +6592,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-01T13:36:44.523551+09:00",
-      "last_updated": "2026-12-21T17:45:13.417405+09:00",
+      "last_updated": "2026-12-22T05:11:06.077906+09:00",
       "seq": 0
     },
     "Q3g0B": {
@@ -6617,7 +6628,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-08-26T23:01:21.797504+09:00",
-      "last_updated": "2026-12-21T17:45:13.417405+09:00",
+      "last_updated": "2026-12-22T05:11:06.077906+09:00",
       "seq": 2
     },
     "5KFcg": {
@@ -6653,7 +6664,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-06T23:19:36.481596+09:00",
-      "last_updated": "2026-12-21T17:45:13.417405+09:00",
+      "last_updated": "2026-12-22T05:11:06.077906+09:00",
       "seq": 0
     },
     "YpLMf": {
@@ -6689,7 +6700,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-04T12:04:33.291976+09:00",
-      "last_updated": "2026-12-21T17:45:13.417405+09:00",
+      "last_updated": "2026-12-22T05:11:06.077906+09:00",
       "seq": 0
     },
     "UmmZh": {
@@ -6725,7 +6736,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-15T21:39:29.967632+09:00",
-      "last_updated": "2026-12-21T17:45:13.417405+09:00",
+      "last_updated": "2026-12-22T05:11:06.077906+09:00",
       "seq": 0
     },
     "GIPsO": {
@@ -6761,7 +6772,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-07T20:22:45.172258+09:00",
-      "last_updated": "2026-12-21T17:45:13.417405+09:00",
+      "last_updated": "2026-12-22T05:11:06.077906+09:00",
       "seq": 0
     },
     "5ztdR": {
@@ -6797,7 +6808,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-07T20:22:45.172258+09:00",
-      "last_updated": "2026-12-21T17:45:13.417405+09:00",
+      "last_updated": "2026-12-22T05:11:06.077906+09:00",
       "seq": 0
     },
     "NDVtB": {
@@ -6826,17 +6837,14 @@
       "raw_json": {
         "id": "NDVtB",
         "title": "トイコンプLimited SelectCS～【MAX2】～",
-        "region": "JP",
-        "useDetailEntryMenu": false,
+        "status": "OPENED",
         "useMultiPhaseTournament": false,
         "publicStatus": "PUBLIC",
-        "status": "OPENED",
-        "useExternalSiteForEntry": false,
-        "advertisementDisabled": false,
+        "region": "JP",
         "__typename": "Competition"
       },
       "first_seen": "2026-12-21T17:45:13.417405+09:00",
-      "last_updated": "2026-12-21T17:45:13.417405+09:00",
+      "last_updated": "2026-12-22T05:11:06.077906+09:00",
       "seq": 0
     },
     "QMyrP": {
@@ -6872,7 +6880,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-12T06:52:33.357097+09:00",
-      "last_updated": "2026-12-21T17:45:13.417405+09:00",
+      "last_updated": "2026-12-22T05:11:06.077906+09:00",
       "seq": 0
     },
     "NS6Dj": {
@@ -6908,7 +6916,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-06T23:19:36.481596+09:00",
-      "last_updated": "2026-12-21T17:45:13.417405+09:00",
+      "last_updated": "2026-12-22T05:11:06.077906+09:00",
       "seq": 0
     },
     "pmrom": {
@@ -6944,7 +6952,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-10T03:49:46.126186+09:00",
-      "last_updated": "2026-12-21T17:45:13.417405+09:00",
+      "last_updated": "2026-12-22T05:11:06.077906+09:00",
       "seq": 0
     },
     "M4wPB": {
@@ -6980,7 +6988,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-15T23:57:55.328856+09:00",
-      "last_updated": "2026-12-21T17:45:13.417405+09:00",
+      "last_updated": "2026-12-22T05:11:06.077906+09:00",
       "seq": 1
     },
     "qN2s5": {
@@ -6997,7 +7005,7 @@
       "entry_fee": "",
       "capacity": "32人",
       "entry_period": "2026/12/05(土) 05:00 〜",
-      "image_url": "https://img.tonamel.com/c!/f=webp:auto,w=512,h=288,a=2/upload_images/organize_competition/WxnZp/0c82a1024e9d81a75bc4d110ff8bfdb23bbf03055718c9197ccb1ade410fd121.jpg",
+      "image_url": "https://img.tonamel.com/c!/f=webp:auto,w=512,h=288,a=2/upload_images/organize_competition/WxnZp/1a6790285c0b85ea862459d919834093c329e18ef21bcdc535c2474510a6e965.jpg",
       "prefecture": "神奈川県",
       "region": "関東",
       "capacity_num": 32,
@@ -7016,7 +7024,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-05T23:12:10.709396+09:00",
-      "last_updated": "2026-12-21T17:45:13.417405+09:00",
+      "last_updated": "2026-12-22T05:11:06.077906+09:00",
       "seq": 0
     },
     "rKmnu": {
@@ -7052,7 +7060,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-19T10:59:52.380228+09:00",
-      "last_updated": "2026-12-21T17:45:13.417405+09:00",
+      "last_updated": "2026-12-22T05:11:06.077906+09:00",
       "seq": 0
     },
     "txHuy": {
@@ -7088,7 +7096,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-17T03:51:55.859202+09:00",
-      "last_updated": "2026-12-21T17:45:13.417405+09:00",
+      "last_updated": "2026-12-22T05:11:06.077906+09:00",
       "seq": 0
     },
     "tFfY3": {
@@ -7124,7 +7132,47 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-14T08:43:00.172297+09:00",
-      "last_updated": "2026-12-21T17:45:13.417405+09:00",
+      "last_updated": "2026-12-22T05:11:06.077906+09:00",
+      "seq": 0
+    },
+    "e2OqF": {
+      "id": "e2OqF",
+      "url": "https://tonamel.com/competition/e2OqF",
+      "title": "【クロスタ】箱争奪 ふもスタ（1/13）",
+      "start_at": "2027-01-13T19:30:00+09:00",
+      "end_at": null,
+      "start_date": "2027-01-13",
+      "format": "オフライン",
+      "venue": "ふもっふトレカ FUMOAKIHABARA SHOWROOM店",
+      "address": "〒101-0021 東京都千代田区外神田5丁目1-5 ACN秋葉原PLACE 8階(旧国際ビル)",
+      "organizer": "ふもっふトレカ",
+      "entry_fee": "500円",
+      "capacity": "16人",
+      "entry_period": "2026/12/22(火) 00:00 〜",
+      "image_url": "https://img.tonamel.com/c!/f=webp:auto,w=512,h=288,a=2/upload_images/organize_competition/oLalM/0ac33083402d4ee7ff2d82964ccac978347661c44405ac82d56e685c51be9707.png",
+      "prefecture": "東京都",
+      "region": "関東",
+      "capacity_num": 16,
+      "fee_num": 500,
+      "is_online": false,
+      "source": "detail",
+      "detail_version": 3,
+      "raw_text": "【クロスタ】箱争奪 ふもスタ（1/13）\n主催：\nふもっふトレカ\nXrossStars\nイベント開始予定\n2027/01/13(水) 19:30 〜\nトーナメント形式\nスイスドロー\n参加枠の上限\n16人\n参加枠の上限を超えた場合\nエントリー先着順\n支払い済みになった順に参加が自動的に確定します。\n開催形式\nオフライン\nイベント詳細\n\n▼概要\n\n「ふもっふトレカ」が主催する、Xross Stars（クロスタ）のオーガナイザーイベントです。\n\n秋葉原で、ブースターパック第5弾『Ignition Vortex』1BOXをかけて対戦する箱争奪戦です！\n\n※この日は通常のショップバトルに代わって開催します。\n\n\n\n\n▼大会詳細\n\n●日時：2027年1月13日(水) 19:30〜\n\n　※ 19:15〜19:30 受付\n\n●会場：〒101-0021 東京都千代田区外神田5丁目1-5 ACN秋葉原PLACE 8階(旧国際ビル)\n\n　※秋葉原駅徒歩9分、末広町駅徒歩1分\n\n●参加費：500円\n\n　※お支払い方法：現金 もしくは クレジットカード、PayPay、交通系IC、QUICPayなど\n\n●定員：最大16名\n\n　※当日の状況により、定員を増枠する場合がございます。あらかじめご了承ください。\n\n●持ち物：\n\n　・使用するデッキ\n\n　・ダメージカウンター（ダイスでも可）\n\n●対戦形式：\n\n　スイスドロー形式（全勝者が1名になるまで）\n\n　※参加人数によって回戦数が変わります。\n\n　最終成績が並んだ場合は、オポネント(対戦相手の累計勝率)により順位を決定します。\n\n●対戦時間・決着方法：\n\n　・2本先取（BO3）・1試合35分\n\n　・時間切れの場合は両者敗北\n\n●レギュレーション：\n\n　・公式大会のレギュレーション・フロアルールに準じます\n\n　・プロキシ(代用カード)の使用不可\n\n　・大会中のデッキ変更不可\n\n●景品：\n\n→優勝：ブースターパック第5弾『Ignition Vortex』1BOX\n\n※景品内容は予定です。当日の進行状況等により変更となる場合があります。\n\n\n\n\n⚠️ 注意事項\n\nトラブルを未然に防ぎ、皆様が気持ちよくプレイできる環境作りのため、下記に該当する方のご参加はお断りさせていただきます。\n\n・過去に公式規約違反やトラブルの履歴がある方\n\n・SNS上で他者への誹謗中傷等の履歴がある方\n\n・運営・ジャッジの指示に従っていただけない方\n\n●キャンセルについて：\n\n　キャンセルは必ず本トナメル上の設定期限内に行ってください。\n\n　無断キャンセルをされた場合、今後のふもっふトレカ関連イベントへの参加をお断りさせていただくことがあります。\n\n●その他：\n\n・当日の様子や優勝者のデッキを撮影し、X(旧Twitter)やYouTube等に投稿させていただく場合がございます。ご協力のほどよろしくお願いいたします。\n\n・対戦中にトラブルや不明点が発生した場合は、席を立たずにその場で運営スタッフを呼んでください。\n\n・敷地内は食事禁止・禁煙となります。蓋付きの飲み物のみ持込可能となります。\n\n・ゴミはお持ち帰りくださいませ。\n\n・本イベントは、Xross Starsのイベントオーガナイザーが主催するイベントです。\n\n続きを読む\n開催場所\nふもっふトレカ FUMOAKIHABARA SHOWROOM店\n〒101-0021 東京都千代田区外神田5丁目1-5　8階\n連絡先\nx.com/fumotcg_xs\nシェア\nイベントID\ne2OqF\n\nイベントに参加\n\nエントリー\n",
+      "raw_json": {
+        "id": "e2OqF",
+        "title": "【クロスタ】箱争奪 ふもスタ（1/13）",
+        "region": "JP",
+        "useDetailEntryMenu": false,
+        "useMultiPhaseTournament": false,
+        "publicStatus": "PUBLIC",
+        "contact": "https://x.com/fumotcg_xs",
+        "status": "OPENED",
+        "useExternalSiteForEntry": false,
+        "advertisementDisabled": false,
+        "__typename": "Competition"
+      },
+      "first_seen": "2026-12-22T05:11:06.077906+09:00",
+      "last_updated": "2026-12-22T05:11:06.077906+09:00",
       "seq": 0
     },
     "1T2ww": {
@@ -7160,7 +7208,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-14T03:29:03.243195+09:00",
-      "last_updated": "2026-12-21T17:45:13.417405+09:00",
+      "last_updated": "2026-12-22T05:11:06.077906+09:00",
       "seq": 0
     },
     "QVdgI": {
@@ -7196,7 +7244,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-15T02:14:07.833369+09:00",
-      "last_updated": "2026-12-21T17:45:13.417405+09:00",
+      "last_updated": "2026-12-22T05:11:06.077906+09:00",
       "seq": 0
     },
     "8J4Sg": {
@@ -7232,7 +7280,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-19T23:01:25.842371+09:00",
-      "last_updated": "2026-12-21T17:45:13.417405+09:00",
+      "last_updated": "2026-12-22T05:11:06.077906+09:00",
       "seq": 0
     },
     "hgiKV": {
@@ -7268,7 +7316,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-15T02:14:07.833369+09:00",
-      "last_updated": "2026-12-21T17:45:13.417405+09:00",
+      "last_updated": "2026-12-22T05:11:06.077906+09:00",
       "seq": 0
     },
     "Hcrqv": {
@@ -7304,7 +7352,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-15T23:57:55.328856+09:00",
-      "last_updated": "2026-12-21T17:45:13.417405+09:00",
+      "last_updated": "2026-12-22T05:11:06.077906+09:00",
       "seq": 0
     },
     "Fg4DL": {
@@ -7340,7 +7388,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-23T19:40:07.801332+09:00",
-      "last_updated": "2026-12-21T17:45:13.417405+09:00",
+      "last_updated": "2026-12-22T05:11:06.077906+09:00",
       "seq": 0
     },
     "pdKoW": {
@@ -7376,7 +7424,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-09T01:33:17.424155+09:00",
-      "last_updated": "2026-12-21T17:45:13.417405+09:00",
+      "last_updated": "2026-12-22T05:11:06.077906+09:00",
       "seq": 0
     },
     "VqpWO": {
@@ -7412,7 +7460,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-20T23:21:42.880594+09:00",
-      "last_updated": "2026-12-21T17:45:13.417405+09:00",
+      "last_updated": "2026-12-22T05:11:06.077906+09:00",
       "seq": 0
     },
     "StWlC": {
@@ -7448,7 +7496,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-18T02:10:56.881468+09:00",
-      "last_updated": "2026-12-21T17:45:13.417405+09:00",
+      "last_updated": "2026-12-22T05:11:06.077906+09:00",
       "seq": 0
     },
     "zGrd4": {
@@ -7484,7 +7532,47 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-15T21:39:29.967632+09:00",
-      "last_updated": "2026-12-21T17:45:13.417405+09:00",
+      "last_updated": "2026-12-22T05:11:06.077906+09:00",
+      "seq": 0
+    },
+    "pyFYB": {
+      "id": "pyFYB",
+      "url": "https://tonamel.com/competition/pyFYB",
+      "title": "【クロスタ】箱争奪 ふもスタ（1/27）",
+      "start_at": "2027-01-27T19:30:00+09:00",
+      "end_at": null,
+      "start_date": "2027-01-27",
+      "format": "オフライン",
+      "venue": "ふもっふトレカ FUMOAKIHABARA SHOWROOM店",
+      "address": "〒101-0021 東京都千代田区外神田5丁目1-5 ACN秋葉原PLACE 8階(旧国際ビル)",
+      "organizer": "ふもっふトレカ",
+      "entry_fee": "500円",
+      "capacity": "16人",
+      "entry_period": "2026/12/22(火) 00:00 〜",
+      "image_url": "https://img.tonamel.com/c!/f=webp:auto,w=512,h=288,a=2/upload_images/organize_competition/oLalM/7ca2e18197e72d2cacf6e62cad413fd67780556a4e856739933295a231fc6589.png",
+      "prefecture": "東京都",
+      "region": "関東",
+      "capacity_num": 16,
+      "fee_num": 500,
+      "is_online": false,
+      "source": "detail",
+      "detail_version": 3,
+      "raw_text": "【クロスタ】箱争奪 ふもスタ（1/27）\n主催：\nふもっふトレカ\nXrossStars\nイベント開始予定\n2027/01/27(水) 19:30 〜\nトーナメント形式\nスイスドロー\n参加枠の上限\n16人\n参加枠の上限を超えた場合\nエントリー先着順\n支払い済みになった順に参加が自動的に確定します。\n開催形式\nオフライン\nイベント詳細\n\n▼概要\n\n「ふもっふトレカ」が主催する、Xross Stars（クロスタ）のオーガナイザーイベントです。\n\n秋葉原で、ブースターパック第5弾『Ignition Vortex』1BOXをかけて対戦する箱争奪戦です！\n\n※この日は通常のショップバトルに代わって開催します。\n\n\n\n\n▼大会詳細\n\n●日時：2027年1月27日(水) 19:30〜\n\n　※ 19:15〜19:30 受付\n\n●会場：〒101-0021 東京都千代田区外神田5丁目1-5 ACN秋葉原PLACE 8階(旧国際ビル)\n\n　※秋葉原駅徒歩9分、末広町駅徒歩1分\n\n●参加費：500円\n\n　※お支払い方法：現金 もしくは クレジットカード、PayPay、交通系IC、QUICPayなど\n\n●定員：最大16名\n\n　※当日の状況により、定員を増枠する場合がございます。あらかじめご了承ください。\n\n●持ち物：\n\n　・使用するデッキ\n\n　・ダメージカウンター（ダイスでも可）\n\n●対戦形式：\n\n　スイスドロー形式（全勝者が1名になるまで）\n\n　※参加人数によって回戦数が変わります。\n\n　最終成績が並んだ場合は、オポネント(対戦相手の累計勝率)により順位を決定します。\n\n●対戦時間・決着方法：\n\n　・2本先取（BO3）・1試合35分\n\n　・時間切れの場合は両者敗北\n\n●レギュレーション：\n\n　・公式大会のレギュレーション・フロアルールに準じます\n\n　・プロキシ(代用カード)の使用不可\n\n　・大会中のデッキ変更不可\n\n●景品：\n\n→優勝：ブースターパック第5弾『Ignition Vortex』1BOX\n\n※景品内容は予定です。当日の進行状況等により変更となる場合があります。\n\n\n\n\n⚠️ 注意事項\n\nトラブルを未然に防ぎ、皆様が気持ちよくプレイできる環境作りのため、下記に該当する方のご参加はお断りさせていただきます。\n\n・過去に公式規約違反やトラブルの履歴がある方\n\n・SNS上で他者への誹謗中傷等の履歴がある方\n\n・運営・ジャッジの指示に従っていただけない方\n\n●キャンセルについて：\n\n　キャンセルは必ず本トナメル上の設定期限内に行ってください。\n\n　無断キャンセルをされた場合、今後のふもっふトレカ関連イベントへの参加をお断りさせていただくことがあります。\n\n●その他：\n\n・当日の様子や優勝者のデッキを撮影し、X(旧Twitter)やYouTube等に投稿させていただく場合がございます。ご協力のほどよろしくお願いいたします。\n\n・対戦中にトラブルや不明点が発生した場合は、席を立たずにその場で運営スタッフを呼んでください。\n\n・敷地内は食事禁止・禁煙となります。蓋付きの飲み物のみ持込可能となります。\n\n・ゴミはお持ち帰りくださいませ。\n\n・本イベントは、Xross Starsのイベントオーガナイザーが主催するイベントです。\n\n続きを読む\n開催場所\nふもっふトレカ FUMOAKIHABARA SHOWROOM店\n〒101-0021 東京都千代田区外神田5丁目1-5　8階\n連絡先\nx.com/fumotcg_xs\nシェア\nイベントID\npyFYB\n\nイベントに参加\n\nエントリー\n",
+      "raw_json": {
+        "id": "pyFYB",
+        "title": "【クロスタ】箱争奪 ふもスタ（1/27）",
+        "region": "JP",
+        "useDetailEntryMenu": false,
+        "useMultiPhaseTournament": false,
+        "publicStatus": "PUBLIC",
+        "contact": "https://x.com/fumotcg_xs",
+        "status": "OPENED",
+        "useExternalSiteForEntry": false,
+        "advertisementDisabled": false,
+        "__typename": "Competition"
+      },
+      "first_seen": "2026-12-22T05:11:06.077906+09:00",
+      "last_updated": "2026-12-22T05:11:06.077906+09:00",
       "seq": 0
     },
     "QIt25": {
@@ -7520,7 +7608,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-23T19:40:07.801332+09:00",
-      "last_updated": "2026-12-21T17:45:13.417405+09:00",
+      "last_updated": "2026-12-22T05:11:06.077906+09:00",
       "seq": 0
     },
     "GOf34": {
@@ -7556,7 +7644,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-06T23:19:36.481596+09:00",
-      "last_updated": "2026-12-21T17:45:13.417405+09:00",
+      "last_updated": "2026-12-22T05:11:06.077906+09:00",
       "seq": 0
     },
     "SD0pM": {
@@ -7592,7 +7680,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-15T02:14:07.833369+09:00",
-      "last_updated": "2026-12-21T17:45:13.417405+09:00",
+      "last_updated": "2026-12-22T05:11:06.077906+09:00",
       "seq": 0
     }
   }

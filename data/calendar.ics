@@ -3055,6 +3055,22 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:tonamel-e2OqF@xrossstars-watcher
+DTSTAMP:20261221T201106Z
+SEQUENCE:0
+DTSTART:20270113T103000Z
+DTEND:20270113T143000Z
+SUMMARY:【クロスタ】箱争奪 ふもスタ（1/13）
+DESCRIPTION:会場: オフライン / ふもっふトレカ FUMOAKIHABARA S
+ HOWROOM店\n主催: ふもっふトレカ\n参加費: 500円\n定員: 16
+ 人\nエントリー期間: 2026/12/22(火) 00:00 〜\n\nhttps://tonamel.c
+ om/competition/e2OqF
+URL:https://tonamel.com/competition/e2OqF
+LOCATION:ふもっふトレカ FUMOAKIHABARA SHOWROOM店
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:tonamel-1T2ww@xrossstars-watcher
 DTSTAMP:20261113T182903Z
 SEQUENCE:0
@@ -3207,6 +3223,22 @@ DESCRIPTION:会場: オフライン\n主催: Japan TCG Center吉祥寺駅
  \n\nhttps://tonamel.com/competition/zGrd4
 URL:https://tonamel.com/competition/zGrd4
 LOCATION:オフライン
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tonamel-pyFYB@xrossstars-watcher
+DTSTAMP:20261221T201106Z
+SEQUENCE:0
+DTSTART:20270127T103000Z
+DTEND:20270127T143000Z
+SUMMARY:【クロスタ】箱争奪 ふもスタ（1/27）
+DESCRIPTION:会場: オフライン / ふもっふトレカ FUMOAKIHABARA S
+ HOWROOM店\n主催: ふもっふトレカ\n参加費: 500円\n定員: 16
+ 人\nエントリー期間: 2026/12/22(火) 00:00 〜\n\nhttps://tonamel.c
+ om/competition/pyFYB
+URL:https://tonamel.com/competition/pyFYB
+LOCATION:ふもっふトレカ FUMOAKIHABARA SHOWROOM店
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
