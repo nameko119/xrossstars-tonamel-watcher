@@ -3287,4 +3287,19 @@ LOCATION:コーギーアール名古屋店
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:tonamel-ZpX25@xrossstars-watcher
+DTSTAMP:20261222T175706Z
+SEQUENCE:0
+DTSTART:20270403T030000Z
+DTEND:20270403T070000Z
+SUMMARY:達神杯
+DESCRIPTION:会場: オフライン / ブックマーケット　高岡店\
+ n主催: 富山クロスタ部\n定員: 32人\nエントリー期間: 2026
+ /12/10(木) 13:00 〜\n\nhttps://tonamel.com/competition/ZpX25
+URL:https://tonamel.com/competition/ZpX25
+LOCATION:ブックマーケット　高岡店
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
