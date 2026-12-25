@@ -3196,6 +3196,24 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:tonamel-EVKhi@xrossstars-watcher
+DTSTAMP:20261225T085345Z
+SEQUENCE:0
+DTSTART:20270124T020000Z
+DTEND:20270124T060000Z
+SUMMARY:第5回　SODA CUP × XrossStars【3on3】※特殊レギュレー
+ ション
+DESCRIPTION:会場: オフライン / 麻布台ヒルズ森JPタワー　24
+ 階　 株式会社アルトワイズ 特設イベントスペース\n主
+ 催: SODA CUP\n定員: 64チーム\nエントリー期間: 2026/12/27(日)
+  18:00 〜\n\nhttps://tonamel.com/competition/EVKhi
+URL:https://tonamel.com/competition/EVKhi
+LOCATION:麻布台ヒルズ森JPタワー　24階　 株式会社アルト
+ ワイズ 特設イベントスペース
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:tonamel-StWlC@xrossstars-watcher
 DTSTAMP:20261217T171056Z
 SEQUENCE:0
