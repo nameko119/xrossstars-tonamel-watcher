@@ -2,17 +2,20 @@
   "meta": {
     "schema_version": 1,
     "note": "初回実行時にTonamel掲載中の大会がここへ書き込まれます。空のままにしておいてください。",
-    "last_run": "2026-12-27T20:42:42.271814+09:00",
+    "last_run": "2026-12-28T03:48:42.231713+09:00",
     "count": 214,
     "last_run_info": {
-      "list_count": 31,
-      "api_hit": 31,
-      "new": 1,
+      "list_count": 29,
+      "api_hit": 29,
+      "new": 0,
       "changed": 0,
       "notify": {
-        "mode": "sent",
-        "sent": 1,
-        "delivered_pending": false
+        "mode": "deferred",
+        "pending": {
+          "seed": null,
+          "new": 0,
+          "changed": 0
+        }
       },
       "errors": []
     }
@@ -6761,7 +6764,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-07T20:22:45.172258+09:00",
-      "last_updated": "2026-12-27T20:42:40.977123+09:00",
+      "last_updated": "2026-12-28T03:48:42.212114+09:00",
       "seq": 0
     },
     "rkWXP": {
@@ -6791,17 +6794,14 @@
         "id": "rkWXP",
         "title": "777杯 年末交流会",
         "description": "<p>年末最後のクロスタ納めしませんか？</p><p>交流会なのでわいわい遊んで貰えればと思います😊</p><p>※人数が集まるようなら参加費を少しだけ貰って景品もだします！</p><p></p><p>13時 受付</p><p>17時位を目安に1度終了とします</p><p>（その後残ってもらうのは各自の判断でお願いします）</p>",
-        "region": "JP",
-        "useDetailEntryMenu": false,
+        "status": "OPENED",
         "useMultiPhaseTournament": false,
         "publicStatus": "PUBLIC",
-        "status": "OPENED",
-        "useExternalSiteForEntry": false,
-        "advertisementDisabled": false,
+        "region": "JP",
         "__typename": "Competition"
       },
       "first_seen": "2026-12-27T20:42:40.977123+09:00",
-      "last_updated": "2026-12-27T20:42:40.977123+09:00",
+      "last_updated": "2026-12-28T03:48:42.212114+09:00",
       "seq": 0
     },
     "5ztdR": {
@@ -6837,7 +6837,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-07T20:22:45.172258+09:00",
-      "last_updated": "2026-12-27T20:42:40.977123+09:00",
+      "last_updated": "2026-12-28T03:48:42.212114+09:00",
       "seq": 0
     },
     "NDVtB": {
@@ -6873,7 +6873,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-21T17:45:13.417405+09:00",
-      "last_updated": "2026-12-27T20:42:40.977123+09:00",
+      "last_updated": "2026-12-28T03:48:42.212114+09:00",
       "seq": 0
     },
     "QMyrP": {
@@ -6909,7 +6909,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-12T06:52:33.357097+09:00",
-      "last_updated": "2026-12-27T20:42:40.977123+09:00",
+      "last_updated": "2026-12-28T03:48:42.212114+09:00",
       "seq": 0
     },
     "NS6Dj": {
@@ -6945,7 +6945,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-06T23:19:36.481596+09:00",
-      "last_updated": "2026-12-27T20:42:40.977123+09:00",
+      "last_updated": "2026-12-28T03:48:42.212114+09:00",
       "seq": 0
     },
     "pmrom": {
@@ -6981,7 +6981,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-10T03:49:46.126186+09:00",
-      "last_updated": "2026-12-27T20:42:40.977123+09:00",
+      "last_updated": "2026-12-28T03:48:42.212114+09:00",
       "seq": 0
     },
     "M4wPB": {
@@ -7017,7 +7017,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-15T23:57:55.328856+09:00",
-      "last_updated": "2026-12-27T20:42:40.977123+09:00",
+      "last_updated": "2026-12-28T03:48:42.212114+09:00",
       "seq": 1
     },
     "qN2s5": {
@@ -7053,7 +7053,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-05T23:12:10.709396+09:00",
-      "last_updated": "2026-12-27T20:42:40.977123+09:00",
+      "last_updated": "2026-12-28T03:48:42.212114+09:00",
       "seq": 1
     },
     "rKmnu": {
@@ -7089,7 +7089,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-19T10:59:52.380228+09:00",
-      "last_updated": "2026-12-27T20:42:40.977123+09:00",
+      "last_updated": "2026-12-28T03:48:42.212114+09:00",
       "seq": 0
     },
     "txHuy": {
@@ -7125,7 +7125,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-17T03:51:55.859202+09:00",
-      "last_updated": "2026-12-27T20:42:40.977123+09:00",
+      "last_updated": "2026-12-28T03:48:42.212114+09:00",
       "seq": 0
     },
     "tFfY3": {
@@ -7161,7 +7161,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-14T08:43:00.172297+09:00",
-      "last_updated": "2026-12-27T20:42:40.977123+09:00",
+      "last_updated": "2026-12-28T03:48:42.212114+09:00",
       "seq": 0
     },
     "e2OqF": {
@@ -7197,7 +7197,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-22T05:11:06.077906+09:00",
-      "last_updated": "2026-12-27T20:42:40.977123+09:00",
+      "last_updated": "2026-12-28T03:48:42.212114+09:00",
       "seq": 0
     },
     "1T2ww": {
@@ -7233,7 +7233,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-14T03:29:03.243195+09:00",
-      "last_updated": "2026-12-27T20:42:40.977123+09:00",
+      "last_updated": "2026-12-28T03:48:42.212114+09:00",
       "seq": 0
     },
     "QVdgI": {
@@ -7269,7 +7269,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-15T02:14:07.833369+09:00",
-      "last_updated": "2026-12-27T20:42:40.977123+09:00",
+      "last_updated": "2026-12-28T03:48:42.212114+09:00",
       "seq": 0
     },
     "8J4Sg": {
@@ -7305,7 +7305,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-19T23:01:25.842371+09:00",
-      "last_updated": "2026-12-27T20:42:40.977123+09:00",
+      "last_updated": "2026-12-28T03:48:42.212114+09:00",
       "seq": 0
     },
     "hgiKV": {
@@ -7341,7 +7341,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-15T02:14:07.833369+09:00",
-      "last_updated": "2026-12-27T20:42:40.977123+09:00",
+      "last_updated": "2026-12-28T03:48:42.212114+09:00",
       "seq": 0
     },
     "Hcrqv": {
@@ -7377,7 +7377,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-15T23:57:55.328856+09:00",
-      "last_updated": "2026-12-27T20:42:40.977123+09:00",
+      "last_updated": "2026-12-28T03:48:42.212114+09:00",
       "seq": 0
     },
     "Fg4DL": {
@@ -7413,7 +7413,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-23T19:40:07.801332+09:00",
-      "last_updated": "2026-12-27T20:42:40.977123+09:00",
+      "last_updated": "2026-12-28T03:48:42.212114+09:00",
       "seq": 0
     },
     "pdKoW": {
@@ -7449,7 +7449,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-09T01:33:17.424155+09:00",
-      "last_updated": "2026-12-27T20:42:40.977123+09:00",
+      "last_updated": "2026-12-28T03:48:42.212114+09:00",
       "seq": 0
     },
     "VqpWO": {
@@ -7485,7 +7485,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-20T23:21:42.880594+09:00",
-      "last_updated": "2026-12-27T20:42:40.977123+09:00",
+      "last_updated": "2026-12-28T03:48:42.212114+09:00",
       "seq": 0
     },
     "EVKhi": {
@@ -7514,17 +7514,14 @@
       "raw_json": {
         "id": "EVKhi",
         "title": "第5回　SODA CUP × XrossStars【3on3】※特殊レギュレーション",
-        "region": "JP",
-        "useDetailEntryMenu": false,
+        "status": "OPENED",
         "useMultiPhaseTournament": false,
         "publicStatus": "PUBLIC",
-        "status": "OPENED",
-        "useExternalSiteForEntry": false,
-        "advertisementDisabled": false,
+        "region": "JP",
         "__typename": "Competition"
       },
       "first_seen": "2026-12-25T17:53:45.956485+09:00",
-      "last_updated": "2026-12-25T17:53:45.956485+09:00",
+      "last_updated": "2026-12-28T03:48:42.212114+09:00",
       "seq": 0
     },
     "StWlC": {
@@ -7560,7 +7557,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-18T02:10:56.881468+09:00",
-      "last_updated": "2026-12-27T20:42:40.977123+09:00",
+      "last_updated": "2026-12-28T03:48:42.212114+09:00",
       "seq": 0
     },
     "zGrd4": {
@@ -7596,7 +7593,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-15T21:39:29.967632+09:00",
-      "last_updated": "2026-12-27T20:42:40.977123+09:00",
+      "last_updated": "2026-12-28T03:48:42.212114+09:00",
       "seq": 0
     },
     "pyFYB": {
@@ -7632,7 +7629,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-22T05:11:06.077906+09:00",
-      "last_updated": "2026-12-27T20:42:40.977123+09:00",
+      "last_updated": "2026-12-28T03:48:42.212114+09:00",
       "seq": 0
     },
     "QIt25": {
@@ -7668,7 +7665,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-11-23T19:40:07.801332+09:00",
-      "last_updated": "2026-12-27T20:42:40.977123+09:00",
+      "last_updated": "2026-12-28T03:48:42.212114+09:00",
       "seq": 0
     },
     "GOf34": {
@@ -7704,7 +7701,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-06T23:19:36.481596+09:00",
-      "last_updated": "2026-12-27T20:42:40.977123+09:00",
+      "last_updated": "2026-12-28T03:48:42.212114+09:00",
       "seq": 0
     },
     "SD0pM": {
@@ -7740,7 +7737,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-15T02:14:07.833369+09:00",
-      "last_updated": "2026-12-27T20:42:40.977123+09:00",
+      "last_updated": "2026-12-28T03:48:42.212114+09:00",
       "seq": 0
     },
     "ZpX25": {
@@ -7776,7 +7773,7 @@
         "__typename": "Competition"
       },
       "first_seen": "2026-12-23T02:57:06.445370+09:00",
-      "last_updated": "2026-12-27T20:42:40.977123+09:00",
+      "last_updated": "2026-12-28T03:48:42.212114+09:00",
       "seq": 0
     }
   }
