@@ -3321,6 +3321,22 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:tonamel-0lTBQ@xrossstars-watcher
+DTSTAMP:20261228T094023Z
+SEQUENCE:0
+DTSTART:20270328T033000Z
+DTEND:20270328T073000Z
+SUMMARY:滝行杯#11
+DESCRIPTION:会場: オフライン / flat-工房　池袋店\n主催: 星
+ 屑デビルバッツ\n参加費: ・2000円\n定員: 58人\nエントリ
+ ー期間: 2026/12/28(月) 20:00 〜\n\nhttps://tonamel.com/competition/0l
+ TBQ
+URL:https://tonamel.com/competition/0lTBQ
+LOCATION:flat-工房　池袋店
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:tonamel-ZpX25@xrossstars-watcher
 DTSTAMP:20261222T175706Z
 SEQUENCE:0
