@@ -3276,6 +3276,21 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:tonamel-O6iku@xrossstars-watcher
+DTSTAMP:20270102T120447Z
+SEQUENCE:0
+DTSTART:20270129T110000Z
+DTEND:20270129T150000Z
+SUMMARY:クロスタBambi杯4
+DESCRIPTION:会場: オフライン / カードショップBambi\n主催: 
+ カードショップBambi\n定員: 16人\nエントリー期間: 2027/01/
+ 02(土) 12:00 〜\n\nhttps://tonamel.com/competition/O6iku
+URL:https://tonamel.com/competition/O6iku
+LOCATION:カードショップBambi
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:tonamel-QIt25@xrossstars-watcher
 DTSTAMP:20261123T104007Z
 SEQUENCE:0
@@ -3317,6 +3332,21 @@ DESCRIPTION:会場: オフライン / コーギーアール名古屋店\n
  金) 00:00 〜\n\nhttps://tonamel.com/competition/SD0pM
 URL:https://tonamel.com/competition/SD0pM
 LOCATION:コーギーアール名古屋店
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tonamel-2h6ZF@xrossstars-watcher
+DTSTAMP:20270102T120447Z
+SEQUENCE:0
+DTSTART:20270228T073000Z
+DTEND:20270228T113000Z
+SUMMARY:第3回　花束CS
+DESCRIPTION:会場: オフライン\n主催: Japan TCG Center吉祥寺駅
+ 北口店\n定員: 32人\nエントリー期間: 2027/02/05(金) 16:30 〜
+ \n\nhttps://tonamel.com/competition/2h6ZF
+URL:https://tonamel.com/competition/2h6ZF
+LOCATION:オフライン
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
